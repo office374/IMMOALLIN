@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy | Immo ALL IN</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header is-scrolled">
+      <a class="brand" href="index.html#top" aria-label="Immo ALL IN">
+        <span class="brand-mark"><img class="brand-logo" src="assets/instagram/logo.jpg" alt="" /></span>
+        <span>
+          <strong>Immo ALL IN</strong>
+          <small>Vienna · Austria</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Legal navigation">
+        <a href="impressum.html">Impressum</a>
+        <a href="terms.html">Terms</a>
+        <a href="#unsubscribe">Unsubscribe</a>
+      </nav>
+    </header>
+
+    <main class="legal-page">
+      <p class="section-kicker">Privacy</p>
+      <h1>Privacy Policy / Datenschutzerklärung</h1>
+      <div class="legal-grid">
+        <section class="legal-card">
+          <h2>Data collected</h2>
+          <p>
+            The lead forms collect contact details, language preference, property goal, budget and optional search preferences. Owner forms may include property details and uploaded photos.
+          </p>
+        </section>
+
+        <section class="legal-card">
+          <h2>Purpose</h2>
+          <p>
+            Data is processed to respond to inquiries, prepare property selections, calculate estimated purchase costs, arrange viewings and send property alerts if newsletter consent is given.
+          </p>
+        </section>
+
+        <section class="legal-card">
+          <h2>Consent management</h2>
+          <p>
+            Newsletter and messaging consents should be stored separately from inquiry processing consent. The database schema includes a dedicated <code>consents</code> table for consent type, language, version, confirmation and withdrawal.
+          </p>
+        </section>
+
+        <section class="legal-card" id="unsubscribe">
+          <h2>Newsletter unsubscribe</h2>
+          <p>
+            Every marketing email should include a clear unsubscribe link or contact address. To withdraw consent, contact
+            <a href="https://www.instagram.com/immo_all_in/" target="_blank" rel="noreferrer">@immo_all_in</a> or
+            <a href="tel:+436607793151">+43 660 779 3151</a>.
+          </p>
+        </section>
+
+        <section class="legal-card">
+          <h2>Cookies and analytics</h2>
+          <p>
+            Production setup should connect cookie consent to analytics, maps, pixels and embedded media. Privacy-friendly analytics such as Plausible or Matomo is recommended.
+          </p>
+        </section>
+
+        <section class="legal-card">
+          <h2>Prototype notice</h2>
+          <p>
+            The static MVP stores submitted demo form data in browser localStorage only. A production version should send data to Supabase or a CRM with GDPR-compliant retention, access control and deletion workflows.
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

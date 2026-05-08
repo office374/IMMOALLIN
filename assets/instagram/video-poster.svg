@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Immo ALL IN video poster</title>
+  <desc id="desc">A black and gold Immo ALL IN branded poster for video previews.</desc>
+  <defs>
+    <linearGradient id="gold" x1="170" x2="910" y1="530" y2="1390" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6df8c" />
+      <stop offset="0.45" stop-color="#caa457" />
+      <stop offset="1" stop-color="#8b6a2d" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#2b2517" />
+      <stop offset="0.55" stop-color="#090806" />
+      <stop offset="1" stop-color="#030303" />
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#glow)" />
+  <circle cx="540" cy="760" r="420" fill="none" stroke="#caa457" stroke-width="5" opacity="0.38" />
+  <circle cx="540" cy="760" r="330" fill="none" stroke="#caa457" stroke-width="2" opacity="0.16" />
+  <path d="M195 900 540 585 885 900" fill="none" stroke="url(#gold)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M270 910h540v270H270z" fill="none" stroke="url(#gold)" stroke-width="24" stroke-linejoin="round" />
+  <path d="M365 840V645h140v195M575 840V710h140v130" fill="none" stroke="url(#gold)" stroke-width="22" stroke-linejoin="round" />
+  <path d="M393 700h84M393 760h84M393 820h84M603 765h84M603 825h84" stroke="#f6df8c" stroke-width="16" stroke-linecap="round" opacity="0.82" />
+  <path d="M302 1240h476" stroke="#caa457" stroke-width="5" stroke-linecap="round" opacity="0.55" />
+  <text x="540" y="1360" text-anchor="middle" fill="#f4d77f" font-family="Georgia, 'Times New Roman', serif" font-size="108" letter-spacing="8">IMMO</text>
+  <text x="540" y="1482" text-anchor="middle" fill="#f4d77f" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="10">ALL IN</text>
+  <text x="540" y="1584" text-anchor="middle" fill="#caa457" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="9">KAUFE MIETE INVEST</text>
+</svg>

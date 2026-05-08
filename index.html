@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta
+      name="description"
+      content="Immo ALL IN помогает покупать, инвестировать, арендовать и продавать недвижимость в Австрии с сопровождением полного цикла, расчетом расходов и ранним доступом к объектам."
+    />
+    <title>Immo ALL IN | Недвижимость в Австрии с сопровождением полного цикла</title>
+    <link rel="icon" href="assets/instagram/logo.jpg" />
+    <link rel="preload" as="image" href="assets/vienna-skyline.jpg" />
+    <link rel="stylesheet" href="styles.css?v=20260508x" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Immo ALL IN">
+        <span class="brand-mark">
+          <img class="brand-logo" src="assets/instagram/logo.jpg" alt="" />
+        </span>
+        <span>
+          <strong>Immo ALL IN</strong>
+          <small data-i18n="brandLocation">Вена · Австрия</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Главная навигация" data-aria-i18n="navAria">
+        <a href="#properties" data-i18n="navProperties">Объекты</a>
+        <a href="#buying" data-i18n="navBuying">Покупка</a>
+        <a href="#calculator" data-i18n="navCalculator">Расходы</a>
+        <a href="#owners" data-i18n="navOwners">Собственникам</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Выбор языка" data-aria-i18n="languageSwitchAria">
+          <button class="lang-button is-active" type="button" data-lang="ru">RU</button>
+          <button class="lang-button" type="button" data-lang="en">EN</button>
+          <button class="lang-button" type="button" data-lang="de">DE</button>
+        </div>
+        <a class="icon-link" href="https://www.instagram.com/immo_all_in/" target="_blank" rel="noreferrer" aria-label="Написать Immo ALL IN в Instagram" data-aria-i18n="instagramAria">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="4" />
+            <circle cx="12" cy="12" r="3.5" />
+            <path d="M17.5 6.8h.01" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image hero-vienna-image" src="assets/vienna-skyline.jpg" alt="Панорама Вены" data-alt-i18n="heroImageAlt" />
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="heroEyebrow">Закрытый список покупателей · Вена · Австрия</p>
+            <h1 id="hero-title" data-i18n="heroTitle">Покупка недвижимости в Австрии без хаоса и непонятных шагов</h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+              Immo ALL IN помогает пройти путь от идеи и подбора объекта до просмотра, расчета расходов, проверки следующих шагов и сопровождения сделки в Австрии.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#lead">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+                <span data-i18n="heroPrimary">Получить ранний доступ к объектам</span>
+              </a>
+              <a class="button button-glass" href="#properties">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 5h14v14H5z" />
+                  <path d="M9 9h6M9 13h6" />
+                </svg>
+                <span data-i18n="heroSecondary">Смотреть актуальные объекты</span>
+              </a>
+            </div>
+            <div class="hero-trust" data-trust-list></div>
+          </div>
+
+          <form class="hero-form" data-lead-form>
+            <div class="form-head">
+              <span data-i18n="heroFormLabel">Закрытый список покупателей Immo ALL IN</span>
+              <strong data-i18n="heroFormTitle">Ранний доступ + расчет расходов</strong>
+            </div>
+            <div class="field-grid">
+              <label>
+                <span data-i18n="fieldFirstName">Имя</span>
+                <input name="first_name" type="text" autocomplete="given-name" required />
+              </label>
+              <label>
+                <span data-i18n="fieldEmail">Электронная почта</span>
+                <input name="email" type="email" autocomplete="email" required />
+              </label>
+              <label>
+                <span data-i18n="fieldPhone">Телефон</span>
+                <input name="phone" type="tel" autocomplete="tel" />
+              </label>
+              <label>
+                <span data-i18n="fieldBudget">Бюджет</span>
+                <select name="budget">
+                  <option value="250-400" data-i18n="budgetOption1">250 000-400 000 €</option>
+                  <option value="400-650" data-i18n="budgetOption2">400 000-650 000 €</option>
+                  <option value="650-1000" data-i18n="budgetOption3">650 000-1 000 000 €</option>
+                  <option value="1000+" data-i18n="budgetOption4">от 1 000 000 €</option>
+                </select>
+              </label>
+            </div>
+            <label class="sr-only">
+              <span data-i18n="honeypotLabel">Факс</span>
+              <input name="company_fax" type="text" tabindex="-1" autocomplete="off" />
+            </label>
+            <div class="choice-row" aria-label="Цель" data-aria-i18n="goalAria">
+              <label><input type="radio" name="goal" value="buy" checked /> <span data-i18n="goalBuy">Купить</span></label>
+              <label><input type="radio" name="goal" value="invest" /> <span data-i18n="goalInvest">Инвестировать</span></label>
+              <label><input type="radio" name="goal" value="rent" /> <span data-i18n="goalRent">Арендовать</span></label>
+            </div>
+            <label class="checkbox-line">
+              <input name="consent_processing" type="checkbox" required />
+              <span data-i18n="consentProcessing">Согласен на обработку заявки.</span>
+            </label>
+            <label class="checkbox-line">
+              <input name="consent_newsletter" type="checkbox" />
+              <span data-i18n="consentNewsletter">Хочу получать подборки объектов и уведомления о закрытых предложениях.</span>
+            </label>
+            <button class="button button-primary form-button" type="submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span data-i18n="formSubmit">Получить ранний доступ</span>
+            </button>
+            <p class="microcopy" data-i18n="heroMicrocopy">
+              Зарегистрированные клиенты получают новые объекты и закрытые предложения раньше публичной публикации.
+            </p>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="brand-strip" aria-labelledby="profile-bio-title">
+        <div class="brand-strip-inner">
+          <img src="assets/instagram/logo.jpg" alt="" />
+          <div>
+            <p id="profile-bio-title" data-i18n="profileBioLabel">Профиль Immo ALL IN</p>
+            <strong data-i18n="profileBio">Недвижимость в Австрии: покупка, аренда, инвестиции, сопровождение полного цикла.</strong>
+          </div>
+          <a class="button button-dark" href="https://www.instagram.com/immo_all_in/" target="_blank" rel="noreferrer">
+            <span data-i18n="profileCta">Написать в профиль</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="scenario-band" aria-labelledby="scenario-title">
+        <div class="section-head">
+          <p class="section-kicker" data-i18n="scenarioKicker">Быстрый выбор</p>
+          <h2 id="scenario-title" data-i18n="scenarioTitle">Что вы хотите сделать?</h2>
+        </div>
+        <div class="scenario-grid" data-scenario-grid></div>
+      </section>
+
+      <section class="section private-list" aria-labelledby="private-title">
+        <div class="split-copy">
+          <div>
+            <p class="section-kicker" data-i18n="privateKicker">Закрытый список покупателей</p>
+            <h2 id="private-title" data-i18n="privateTitle">Лучшие объекты часто уходят до широкой публикации</h2>
+          </div>
+          <div>
+            <p data-i18n="privateCopy">
+              Зарегистрируйтесь, чтобы получать подходящие предложения раньше, понимать реальные расходы и двигаться быстрее других покупателей.
+            </p>
+            <div class="pill-list" data-private-list></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" aria-labelledby="benefits-title">
+        <div class="section-head">
+          <p class="section-kicker" data-i18n="benefitsKicker">Сервис полного сопровождения</p>
+          <h2 id="benefits-title" data-i18n="benefitsTitle">Полное сопровождение при работе с недвижимостью в Австрии</h2>
+        </div>
+        <div class="benefit-grid" data-benefit-grid></div>
+      </section>
+
+      <section class="section activity-section" id="activity" aria-labelledby="activity-title">
+        <div class="section-head activity-head">
+          <div>
+            <p class="section-kicker" data-i18n="activityKicker">Активность команды</p>
+            <h2 id="activity-title" data-i18n="activityTitle">Жизнь и работа Immo ALL IN</h2>
+          </div>
+          <p class="section-lead" data-i18n="activityCopy">
+            Видео из Instagram-архива показывают встречи, объекты, события, поездки и рабочие моменты команды.
+          </p>
+        </div>
+        <div class="activity-rail" data-activity-rail></div>
+      </section>
+
+      <section class="section property-section" id="properties" aria-labelledby="properties-title">
+        <div class="section-head with-action">
+          <div>
+            <p class="section-kicker" data-i18n="propertiesKicker">Подборка объектов</p>
+            <h2 id="properties-title" data-i18n="propertiesTitle">Актуальные объекты</h2>
+          </div>
+          <a class="button button-outline" href="#lead">
+            <span data-i18n="propertiesCta">Запросить подборку</span>
+          </a>
+        </div>
+        <div class="property-rail" data-property-rail></div>
+      </section>
+
+      <section class="process" id="buying" aria-labelledby="process-title">
+        <div class="process-media">
+          <img src="assets/instagram/founder.jpg" alt="Основательница Immo ALL IN" data-alt-i18n="processImageAlt" />
+        </div>
+        <div class="process-copy">
+          <p class="section-kicker" data-i18n="processKicker">Покупка в Австрии простыми словами</p>
+          <h2 id="process-title" data-i18n="processTitle">Как проходит покупка недвижимости в Австрии</h2>
+          <div class="process-list" data-process-list></div>
+          <p class="legal-note" data-i18n="processNote">
+            Информация носит общий характер и не заменяет консультацию нотариуса, юриста, налогового консультанта или банка.
+          </p>
+        </div>
+      </section>
+
+      <section class="calculator" id="calculator" aria-labelledby="calculator-title">
+        <div>
+          <p class="section-kicker" data-i18n="calculatorKicker">Калькулятор расходов</p>
+          <h2 id="calculator-title" data-i18n="calculatorTitle">Сколько реально стоит покупка объекта?</h2>
+          <p data-i18n="calculatorCopy">
+            Быстрый ориентир по бюджету покупки: цена объекта плюс типичные налоги, сборы и расходы на сделку.
+          </p>
+        </div>
+
+        <form class="calculator-panel" data-calculator-form>
+          <label>
+            <span data-i18n="calcPrice">Цена объекта</span>
+            <input name="price" type="number" min="50000" step="1000" value="420000" />
+          </label>
+          <label>
+            <span data-i18n="calcObjectType">Тип объекта</span>
+            <select name="object_type">
+              <option value="apartment" data-i18n="typeApartment">Квартира</option>
+              <option value="house" data-i18n="typeHouse">Дом</option>
+              <option value="investment" data-i18n="typeInvestment">Инвестиционный объект</option>
+            </select>
+          </label>
+          <label class="toggle-line">
+            <input name="has_broker" type="checkbox" checked />
+            <span data-i18n="calcBroker">Есть брокерская комиссия</span>
+          </label>
+          <label class="toggle-line">
+            <input name="has_mortgage" type="checkbox" data-mortgage-toggle />
+            <span data-i18n="calcMortgage">Нужна ипотека</span>
+          </label>
+          <label data-loan-field hidden>
+            <span data-i18n="calcLoan">Сумма ипотеки</span>
+            <input name="loan_amount" type="number" min="0" step="1000" value="300000" />
+          </label>
+          <label>
+            <span data-i18n="calcLanguage">Язык консультации</span>
+            <select name="consult_language">
+              <option value="ru" data-i18n="languageRussian">Русский</option>
+              <option value="en" data-i18n="languageEnglish">Английский</option>
+              <option value="de" data-i18n="languageGerman">Немецкий</option>
+            </select>
+          </label>
+          <output class="cost-output" data-cost-output aria-live="polite"></output>
+        </form>
+      </section>
+
+      <section class="section buyers" aria-labelledby="buyers-title">
+        <div class="section-head">
+          <p class="section-kicker" data-i18n="buyersKicker">Для иностранных покупателей</p>
+          <h2 id="buyers-title" data-i18n="buyersTitle">Покупаете недвижимость как иностранный покупатель?</h2>
+        </div>
+        <p class="section-lead" data-i18n="buyersCopy">
+          Покупка недвижимости в Австрии может зависеть от гражданства, статуса проживания и федеральной земли.
+        </p>
+        <div class="buyer-grid" data-buyer-grid></div>
+      </section>
+
+      <section class="investment" id="invest" aria-labelledby="investment-title">
+        <div>
+          <p class="section-kicker" data-i18n="investmentKicker">Инвестиционный анализ</p>
+          <h2 id="investment-title" data-i18n="investmentTitle">Не каждый красивый объект является хорошей инвестицией</h2>
+          <p data-i18n="investmentCopy">
+            Команда помогает смотреть на объект через цену входа, возможную аренду, ликвидность района, расходы, риски ремонта и сценарий удержания.
+          </p>
+        </div>
+        <div class="investment-grid" data-investment-grid></div>
+      </section>
+
+      <section class="owners" id="owners" aria-labelledby="owners-title">
+        <div class="owners-copy">
+          <p class="section-kicker" data-i18n="ownersKicker">Для собственников</p>
+          <h2 id="owners-title" data-i18n="ownersTitle">Хотите продать или сдать объект?</h2>
+          <p data-i18n="ownersCopy">
+            Immo ALL IN помогает представить объект нужной аудитории: покупателям, арендаторам, инвесторам, иностранным клиентам и местному рынку.
+          </p>
+          <img src="assets/vienna-apartment.jpg" alt="Квартира в Вене" data-alt-i18n="ownersImageAlt" />
+        </div>
+        <form class="owner-form" data-owner-form>
+          <div class="field-grid">
+            <label><span data-i18n="fieldFirstName">Имя</span><input name="first_name" required /></label>
+            <label><span data-i18n="fieldLastName">Фамилия</span><input name="last_name" /></label>
+            <label><span data-i18n="fieldEmail">Электронная почта</span><input name="email" type="email" required /></label>
+            <label><span data-i18n="fieldPhone">Телефон</span><input name="phone" type="tel" /></label>
+            <label><span data-i18n="ownerPropertyType">Тип объекта</span><select name="property_type"><option data-i18n="typeApartment">Квартира</option><option data-i18n="typeHouse">Дом</option><option data-i18n="typeCommercial">Коммерческий объект</option></select></label>
+            <label><span data-i18n="ownerDistrict">Адрес / район</span><input name="district" /></label>
+            <label><span data-i18n="ownerArea">Площадь</span><input name="area" type="number" min="1" /></label>
+            <label><span data-i18n="ownerGoal">Цель</span><select name="owner_goal"><option value="sell" data-i18n="ownerSell">Продать</option><option value="rent_out" data-i18n="ownerRentOut">Сдать</option><option value="valuation" data-i18n="ownerValuation">Оценить</option></select></label>
+          </div>
+          <label><span data-i18n="ownerPhotos">Фото</span><input name="photos" type="file" accept="image/*" multiple /></label>
+          <label><span data-i18n="ownerComment">Комментарий</span><textarea name="comment" rows="4"></textarea></label>
+          <label class="checkbox-line">
+            <input name="consent_processing" type="checkbox" required />
+            <span data-i18n="consentProcessing">Согласен на обработку заявки.</span>
+          </label>
+          <button class="button button-primary form-button" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+            <span data-i18n="ownerSubmit">Получить первичную оценку объекта</span>
+          </button>
+          <p class="form-status" data-owner-status role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section social-proof" aria-labelledby="social-title">
+        <div class="section-head">
+          <p class="section-kicker" data-i18n="socialKicker">Материалы из профиля</p>
+          <h2 id="social-title" data-i18n="socialTitle">Как Immo ALL IN объясняет рынок и показывает работу команды</h2>
+        </div>
+        <div class="proof-grid" data-proof-grid></div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="section-kicker" data-i18n="aboutKicker">Об Immo ALL IN</p>
+          <h2 id="about-title" data-i18n="aboutTitle">Клиент не остается один</h2>
+          <p data-i18n="aboutCopy">
+            Immo ALL IN вырос из личного опыта: когда человек покупает, продает или инвестирует, ему нужен не список вариантов, а команда, которая объясняет, координирует и доводит процесс до результата.
+          </p>
+          <div class="about-video-rail" data-about-video-rail></div>
+        </div>
+        <div class="contact-panel">
+          <img class="contact-photo" src="assets/instagram/about-contact.jpg" alt="Материал из профиля Immo ALL IN" data-alt-i18n="contactImageAlt" />
+          <strong data-i18n="contactTitle">Контакты Immo ALL IN</strong>
+          <span data-i18n="contactIntro">Основной канал связи — профиль Immo ALL IN и телефон из профиля.</span>
+          <a href="https://www.instagram.com/immo_all_in/" target="_blank" rel="noreferrer"><span data-i18n="contactInstagramLabel">Профиль</span>: @immo_all_in</a>
+          <a href="https://www.instagram.com/naira_wien/" target="_blank" rel="noreferrer"><span data-i18n="contactFounderLabel">Основательница</span>: @naira_wien</a>
+          <a href="tel:+436607793151"><span data-i18n="contactPhoneLabel">Телефон</span>: +43 660 779 3151</a>
+          <span data-i18n="brandLocationComma">Вена, Австрия</span>
+          <span data-i18n="contactAvailability">Встречи, консультации и просмотры по предварительной договоренности.</span>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-head">
+          <p class="section-kicker" data-i18n="faqKicker">Ответы на вопросы</p>
+          <h2 id="faq-title" data-i18n="faqTitle">Q&A Immo ALL IN</h2>
+        </div>
+        <div class="faq-list" data-faq-list></div>
+      </section>
+
+      <section class="final-lead" id="lead" aria-labelledby="lead-title">
+        <div>
+          <p class="section-kicker" data-i18n="leadKicker">Следующий шаг</p>
+          <h2 id="lead-title" data-i18n="leadTitle">Получите подборку объектов под ваш запрос</h2>
+          <p data-i18n="leadCopy">
+            Первый шаг короткий. После отправки появятся 5 уточняющих вопросов, чтобы подборка была точнее.
+          </p>
+        </div>
+        <div class="lead-steps">
+          <form class="lead-form" data-final-form>
+            <div class="field-grid">
+              <label><span data-i18n="fieldFirstName">Имя</span><input name="first_name" autocomplete="given-name" required /></label>
+              <label><span data-i18n="fieldLastName">Фамилия</span><input name="last_name" autocomplete="family-name" /></label>
+              <label><span data-i18n="fieldEmail">Электронная почта</span><input name="email" type="email" autocomplete="email" required /></label>
+              <label><span data-i18n="fieldPhone">Телефон</span><input name="phone" type="tel" autocomplete="tel" /></label>
+              <label><span data-i18n="fieldLanguage">Язык</span><select name="preferred_language"><option value="ru" data-i18n="languageRussian">Русский</option><option value="en" data-i18n="languageEnglish">Английский</option><option value="de" data-i18n="languageGerman">Немецкий</option></select></label>
+              <label><span data-i18n="fieldLookingFor">Что ищете</span><select name="client_type"><option value="buyer" data-i18n="goalBuy">Купить</option><option value="investor" data-i18n="goalInvest">Инвестировать</option><option value="renter" data-i18n="goalRent">Арендовать</option><option value="owner" data-i18n="goalSell">Продать</option></select></label>
+              <label><span data-i18n="fieldBudget">Бюджет</span><input name="budget" placeholder="400 000 €" data-placeholder-i18n="budgetPlaceholder" /></label>
+            </div>
+            <label class="checkbox-line"><input name="consent_processing" type="checkbox" required /><span data-i18n="consentProcessing">Согласен на обработку заявки.</span></label>
+            <label class="checkbox-line"><input name="consent_newsletter" type="checkbox" /><span data-i18n="consentNewsletter">Хочу получать подборки объектов и уведомления о закрытых предложениях.</span></label>
+            <button class="button button-primary form-button" type="submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              <span data-i18n="formSubmit">Получить ранний доступ</span>
+            </button>
+            <p class="form-status" data-final-status role="status" aria-live="polite"></p>
+          </form>
+
+          <form class="extended-form" data-extended-form hidden>
+            <h3 data-i18n="extendedTitle">Отлично. Ответьте еще на 5 коротких вопросов.</h3>
+            <div class="field-grid">
+              <label><span data-i18n="extendedDistricts">Районы Вены</span><input name="districts" placeholder="1020, 1030, 1190" /></label>
+              <label><span data-i18n="extendedRooms">Количество комнат</span><input name="rooms" type="number" min="1" /></label>
+              <label><span data-i18n="extendedTimeline">Срок покупки</span><select name="timeline"><option data-i18n="timelineShort">0-3 месяца</option><option data-i18n="timelineMedium">3-6 месяцев</option><option data-i18n="timelineLong">6-12 месяцев</option></select></label>
+              <label><span data-i18n="extendedStatus">Гражданство / статус покупателя</span><select name="buyer_status"><option data-i18n="statusEuEea">ЕС / ЕЭЗ</option><option data-i18n="statusThirdCountry">Третья страна</option><option data-i18n="statusAustrian">Австрия</option><option data-i18n="statusUnknown">Пока не знаю</option></select></label>
+              <label><span data-i18n="extendedMortgage">Нужна ипотека</span><select name="mortgage_needed"><option data-i18n="answerYes">Да</option><option data-i18n="answerNo">Нет</option><option data-i18n="answerUnsure">Пока не знаю</option></select></label>
+              <label><span data-i18n="extendedFunds">Собственные средства</span><input name="own_funds" placeholder="120 000 €" data-placeholder-i18n="fundsPlaceholder" /></label>
+              <label><span data-i18n="extendedContact">Предпочтительный способ связи</span><select name="preferred_contact"><option data-i18n="contactEmail">Электронная почта</option><option data-i18n="contactPhone">Телефон</option><option>WhatsApp</option></select></label>
+            </div>
+            <button class="button button-outline form-button" type="submit">
+              <span data-i18n="extendedSubmit">Сохранить ответы</span>
+            </button>
+            <p class="form-status" data-extended-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Immo ALL IN</strong>
+        <p data-i18n="footerCopy">Недвижимость в Австрии с понятным сопровождением для покупки, инвестиций, аренды и собственников.</p>
+      </div>
+      <nav aria-label="Юридические ссылки" data-aria-i18n="footerLegalAria">
+        <a href="impressum.html" data-i18n="footerLegalNotice">Реквизиты сайта</a>
+        <a href="privacy.html" data-i18n="footerPrivacy">Политика конфиденциальности</a>
+        <a href="terms.html" data-i18n="footerTerms">Условия использования</a>
+        <a href="privacy.html#unsubscribe" data-i18n="footerUnsubscribe">Отписка от рассылки</a>
+      </nav>
+      <p class="source-note" data-i18n="sourceNote">
+        Визуальные материалы и тексты адаптированы из Instagram-архива Immo ALL IN. Юридические и стоимостные ориентиры являются общими и требуют проверки перед запуском.
+      </p>
+    </footer>
+
+    <a class="sticky-cta" href="#lead" data-i18n="stickyCta">Получить ранний доступ</a>
+    <script src="site-config.js?v=20260508x"></script>
+    <script src="app.js?v=20260508x"></script>
+  </body>
+</html>
