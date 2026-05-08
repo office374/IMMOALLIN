@@ -46,16 +46,16 @@ git init
 git add .
 git commit -m "Initial Immo ALL IN landing page"
 git branch -M main
-git remote add origin https://github.com/immoallin/immoallin.git
+git remote add origin https://github.com/filianov/immoallin.git
 git push -u origin main
 ```
 
 3. In GitHub, open the repository, then go to `Settings` -> `Pages`.
 4. Under `Build and deployment`, choose `Deploy from a branch`.
 5. Select branch `main` and folder `/ (root)`, then save.
-6. GitHub will publish the site at `https://immoallin.github.io/immoallin/` after the Pages deployment finishes.
+6. GitHub will publish the site at `https://filianov.github.io/immoallin/` after the Pages deployment finishes.
 
-If you want the cleaner root URL `https://immoallin.github.io/`, name the repository `immoallin.github.io` instead.
+If you want the cleaner root URL `https://filianov.github.io/`, name the repository `filianov.github.io` instead.
 
 Official references:
 
