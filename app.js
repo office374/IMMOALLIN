@@ -60,6 +60,265 @@ const aboutVideos = [
   "assets/instagram/activity/18555390160065324.mp4",
 ];
 
+const seoPages = {
+  ru: {
+    locale: "ru_RU",
+    pages: {
+      home: {
+        path: "/",
+        section: "top",
+        h1: "Недвижимость и инвестиции в Австрии",
+        title: "IMMO ALL IN - Недвижимость и инвестиции в Австрии",
+        description:
+          "Покупка, продажа и инвестиции в недвижимость в Австрии. Персональное сопровождение, аналитика и доступ к off-market возможностям.",
+        ogTitle: "IMMO ALL IN - Private Real Estate Advisory",
+        ogDescription: "Недвижимость и инвестиции в Австрии с персональным сопровождением.",
+      },
+      purchase: {
+        path: "/purchase",
+        section: "buying",
+        h1: "Покупка недвижимости в Австрии",
+        title: "Покупка недвижимости в Австрии | IMMO ALL IN",
+        description:
+          "Персональное сопровождение покупки недвижимости в Австрии. Аналитика, стратегия, проверка объекта и координация сделки.",
+        ogTitle: "Покупка недвижимости в Австрии",
+        ogDescription: "Private advisory при покупке недвижимости в Австрии.",
+      },
+      expenses: {
+        path: "/expenses",
+        section: "calculator",
+        h1: "Расходы при покупке недвижимости",
+        title: "Расходы при покупке недвижимости в Австрии | IMMO ALL IN",
+        description:
+          "Налоги, регистрационные сборы, нотариальные и сопутствующие расходы при покупке недвижимости в Австрии.",
+        ogTitle: "Расходы при покупке недвижимости",
+        ogDescription: "Структура расходов и сопровождение сделки в Австрии.",
+      },
+      owners: {
+        path: "/owners",
+        section: "owners",
+        h1: "Сопровождение собственников недвижимости",
+        title: "Сопровождение собственников недвижимости | IMMO ALL IN",
+        description:
+          "Поддержка собственников недвижимости в Австрии: продажа, аренда, сопровождение и координация процессов.",
+        ogTitle: "Сопровождение собственников",
+        ogDescription: "Персональный подход к управлению и сопровождению недвижимости.",
+      },
+      investments: {
+        path: "/investments",
+        section: "invest",
+        h1: "Инвестиционная недвижимость в Австрии",
+        title: "Инвестиционная недвижимость в Австрии | IMMO ALL IN",
+        description:
+          "Инвестиционная недвижимость в Австрии с фокусом на стратегию, доходность и долгосрочную ценность актива.",
+        ogTitle: "Инвестиции в недвижимость Австрии",
+        ogDescription: "Private advisory для инвесторов в недвижимость Австрии.",
+      },
+      about: {
+        path: "/about",
+        section: "about",
+        h1: "Подход IMMO ALL IN",
+        title: "О компании IMMO ALL IN | Вена, Австрия",
+        description:
+          "Команда IMMO ALL IN сопровождает сделки с недвижимостью в Австрии, объединяя стратегию, аналитику и индивидуальный подход.",
+        ogTitle: "IMMO ALL IN - О нас",
+        ogDescription: "Люди, экспертиза, стратегия и результат.",
+      },
+      contacts: {
+        path: "/contacts",
+        section: "contacts",
+        h1: "Контакты",
+        title: "Контакты IMMO ALL IN | Вена, Австрия",
+        description:
+          "Свяжитесь с командой IMMO ALL IN для обсуждения покупки, продажи или инвестиционной недвижимости в Австрии.",
+        ogTitle: "Контакты IMMO ALL IN",
+        ogDescription: "Персональная консультация и сопровождение в Австрии.",
+      },
+    },
+  },
+  en: {
+    locale: "en_US",
+    pages: {
+      home: {
+        path: "/",
+        section: "top",
+        h1: "Real Estate and Investments in Austria",
+        title: "IMMO ALL IN - Real Estate and Investments in Austria",
+        description:
+          "Buying, selling and investing in real estate in Austria. Personal advisory, market analysis and access to discreet opportunities.",
+        ogTitle: "IMMO ALL IN - Private Real Estate Advisory",
+        ogDescription: "Real estate and investments in Austria with personal advisory support.",
+      },
+      purchase: {
+        path: "/purchase",
+        section: "buying",
+        h1: "Buying Property in Austria",
+        title: "Buying Property in Austria | IMMO ALL IN",
+        description:
+          "Personal advisory for buying property in Austria. Analysis, strategy, property review and transaction coordination.",
+        ogTitle: "Buying Property in Austria",
+        ogDescription: "Private advisory for buying property in Austria.",
+      },
+      expenses: {
+        path: "/expenses",
+        section: "calculator",
+        h1: "Costs When Buying Property",
+        title: "Costs When Buying Property in Austria | IMMO ALL IN",
+        description:
+          "Taxes, registration fees, notarial costs and related expenses when buying property in Austria.",
+        ogTitle: "Costs When Buying Property",
+        ogDescription: "Cost structure and transaction advisory in Austria.",
+      },
+      owners: {
+        path: "/owners",
+        section: "owners",
+        h1: "Advisory for Property Owners",
+        title: "Advisory for Property Owners | IMMO ALL IN",
+        description:
+          "Support for property owners in Austria: sale, rental, advisory and process coordination.",
+        ogTitle: "Advisory for Property Owners",
+        ogDescription: "A personal approach to property management, sale and owner advisory.",
+      },
+      investments: {
+        path: "/investments",
+        section: "invest",
+        h1: "Investment Property in Austria",
+        title: "Investment Property in Austria | IMMO ALL IN",
+        description:
+          "Investment property in Austria with a focus on strategy, yield and long-term asset value.",
+        ogTitle: "Real Estate Investment in Austria",
+        ogDescription: "Private advisory for real estate investors in Austria.",
+      },
+      about: {
+        path: "/about",
+        section: "about",
+        h1: "The IMMO ALL IN Approach",
+        title: "About IMMO ALL IN | Vienna, Austria",
+        description:
+          "The IMMO ALL IN team advises on real estate transactions in Austria with strategy, analysis and a personal approach.",
+        ogTitle: "IMMO ALL IN - About Us",
+        ogDescription: "People, expertise, strategy and result.",
+      },
+      contacts: {
+        path: "/contacts",
+        section: "contacts",
+        h1: "Contacts",
+        title: "Contacts IMMO ALL IN | Vienna, Austria",
+        description:
+          "Contact the IMMO ALL IN team to discuss buying, selling or investing in real estate in Austria.",
+        ogTitle: "Contacts IMMO ALL IN",
+        ogDescription: "Personal consultation and real estate advisory in Austria.",
+      },
+    },
+  },
+  de: {
+    locale: "de_AT",
+    pages: {
+      home: {
+        path: "/",
+        section: "top",
+        h1: "Immobilien und Kapitalanlagen in Österreich",
+        title: "IMMO ALL IN - Immobilien und Kapitalanlagen in Österreich",
+        description:
+          "Kauf, Verkauf und Investitionen in Immobilien in Österreich. Persönliche Beratung, Analyse und Zugang zu diskreten Möglichkeiten.",
+        ogTitle: "IMMO ALL IN - Private Immobilienberatung",
+        ogDescription: "Immobilien und Kapitalanlagen in Österreich mit persönlicher Beratung.",
+      },
+      purchase: {
+        path: "/purchase",
+        section: "buying",
+        h1: "Immobilienkauf in Österreich",
+        title: "Immobilienkauf in Österreich | IMMO ALL IN",
+        description:
+          "Persönliche Begleitung beim Immobilienkauf in Österreich. Analyse, Strategie, Objektprüfung und Koordination der Transaktion.",
+        ogTitle: "Immobilienkauf in Österreich",
+        ogDescription: "Private Beratung beim Immobilienkauf in Österreich.",
+      },
+      expenses: {
+        path: "/expenses",
+        section: "calculator",
+        h1: "Kosten beim Immobilienkauf",
+        title: "Kosten beim Immobilienkauf in Österreich | IMMO ALL IN",
+        description:
+          "Steuern, Grundbuchgebühren, notarielle Kosten und weitere Nebenkosten beim Immobilienkauf in Österreich.",
+        ogTitle: "Kosten beim Immobilienkauf",
+        ogDescription: "Kostenstruktur und Begleitung der Transaktion in Österreich.",
+      },
+      owners: {
+        path: "/owners",
+        section: "owners",
+        h1: "Begleitung für Immobilieneigentümer",
+        title: "Begleitung für Immobilieneigentümer | IMMO ALL IN",
+        description:
+          "Unterstützung für Immobilieneigentümer in Österreich: Verkauf, Vermietung, Beratung und Prozesskoordination.",
+        ogTitle: "Begleitung für Eigentümer",
+        ogDescription: "Persönlicher Ansatz für Verwaltung, Verkauf und Begleitung von Immobilien.",
+      },
+      investments: {
+        path: "/investments",
+        section: "invest",
+        h1: "Anlageimmobilien in Österreich",
+        title: "Anlageimmobilien in Österreich | IMMO ALL IN",
+        description:
+          "Anlageimmobilien in Österreich mit Fokus auf Strategie, Rendite und langfristigen Vermögenswert.",
+        ogTitle: "Immobilieninvestitionen in Österreich",
+        ogDescription: "Private Beratung für Immobilieninvestoren in Österreich.",
+      },
+      about: {
+        path: "/about",
+        section: "about",
+        h1: "Der Ansatz von IMMO ALL IN",
+        title: "Über IMMO ALL IN | Wien, Österreich",
+        description:
+          "Das Team von IMMO ALL IN begleitet Immobilientransaktionen in Österreich mit Strategie, Analyse und persönlicher Beratung.",
+        ogTitle: "IMMO ALL IN - Über uns",
+        ogDescription: "Menschen, Expertise, Strategie und Ergebnis.",
+      },
+      contacts: {
+        path: "/contacts",
+        section: "contacts",
+        h1: "Kontakt",
+        title: "Kontakt IMMO ALL IN | Wien, Österreich",
+        description:
+          "Kontaktieren Sie das Team von IMMO ALL IN, um Kauf, Verkauf oder Kapitalanlage in Immobilien in Österreich zu besprechen.",
+        ogTitle: "Kontakt IMMO ALL IN",
+        ogDescription: "Persönliche Beratung und Immobilienbegleitung in Österreich.",
+      },
+    },
+  },
+};
+
+const seoSectionMap = {
+  top: "home",
+  properties: "home",
+  buying: "purchase",
+  private: "purchase",
+  calculator: "expenses",
+  buyers: "expenses",
+  owners: "owners",
+  invest: "investments",
+  about: "about",
+  contacts: "contacts",
+  request: "home",
+};
+
+const seoPathMap = {
+  "/": "home",
+  "/index.html": "home",
+  "/purchase": "purchase",
+  "/purchase/": "purchase",
+  "/expenses": "expenses",
+  "/expenses/": "expenses",
+  "/owners": "owners",
+  "/owners/": "owners",
+  "/investments": "investments",
+  "/investments/": "investments",
+  "/about": "about",
+  "/about/": "about",
+  "/contacts": "contacts",
+  "/contacts/": "contacts",
+};
+
 const content = {
   ru: {
     title: "Immo ALL IN | Недвижимость в Австрии с сопровождением полного цикла",
@@ -80,10 +339,13 @@ const content = {
     navBuying: "Покупка",
     navCalculator: "Расходы",
     navOwners: "Собственникам",
+    navAbout: "О нас",
+    navContacts: "Контакты",
     heroEyebrow: "Закрытый список покупателей · Вена · Австрия",
     heroTitle: "Покупка недвижимости в Австрии без хаоса и непонятных шагов",
     heroSubtitle:
       "Immo ALL IN помогает пройти путь от идеи и подбора объекта до просмотра, расчета расходов, проверки следующих шагов и сопровождения сделки в Австрии.",
+    heroSubtitleNote: "Индивидуальный подход. Конфиденциальность. Надежность на каждом этапе.",
     heroPrimary: "Получить ранний доступ к объектам",
     heroSecondary: "Смотреть актуальные объекты",
     heroFormLabel: "Закрытый список покупателей Immo ALL IN",
@@ -175,7 +437,7 @@ const content = {
     aboutCopy:
       "Immo ALL IN вырос из личного опыта: когда человек покупает, продает или инвестирует, ему нужен не список вариантов, а команда, которая объясняет, координирует и доводит процесс до результата. Цель, бюджет, риски, документы, переговоры и следующий шаг собираются в понятный план.",
     contactTitle: "Контакты Immo ALL IN",
-    contactIntro: "Основной канал связи — профиль Immo ALL IN и телефон из профиля.",
+    contactIntro: "Основной канал связи – профиль Immo ALL IN и телефон из профиля.",
     contactInstagramLabel: "Профиль",
     contactFounderLabel: "Основательница",
     contactPhoneLabel: "Телефон",
@@ -220,7 +482,7 @@ const content = {
     footerCopy:
       "Недвижимость в Австрии с понятным сопровождением для покупки, инвестиций, аренды и собственников.",
     stickyCta: "Получить ранний доступ",
-    thanksLead: "Готово. Заявка сохранена в прототипе, следующий шаг — уточнить параметры подбора.",
+    thanksLead: "Готово. Заявка сохранена в прототипе, следующий шаг – уточнить параметры подбора.",
     thanksOwner: "Спасибо. Объект сохранен в прототипе, команда свяжется со следующим шагом.",
     thanksExtended: "Отлично, дополнительные ответы сохранены.",
     deliveryError: "Данные сохранены в браузере, но отправка во внешнюю систему не прошла. Проверьте подключение формы.",
@@ -381,18 +643,21 @@ const content = {
     navBuying: "Buying",
     navCalculator: "Costs",
     navOwners: "Owners",
+    navAbout: "About",
+    navContacts: "Contacts",
     heroEyebrow: "Private Buyer List · Vienna · Austria",
     heroTitle: "Buy Property in Austria with Clarity and Local Support",
     heroSubtitle:
       "Immo ALL IN helps you move from idea and property search to viewing, cost planning, next-step coordination and transaction support in Austria.",
+    heroSubtitleNote: "Individual approach. Confidentiality. Reliability at every stage.",
     heroPrimary: "Get Early Access to Properties",
     heroSecondary: "View Current Properties",
     heroFormLabel: "Immo ALL IN Private Buyer List",
     heroFormTitle: "Early access and cost estimate",
-    heroMicrocopy: "Registered clients receive new properties and private offers before broad publication.",
+    heroMicrocopy: "Registered clients receive new properties and private opportunities before wider publication.",
     profileBioLabel: "Immo ALL IN profile",
     profileBio: "Real estate in Austria: buying, renting, investing, selling and full-cycle support.",
-    profileCta: "Message the profile",
+    profileCta: "Message us on Instagram",
     fieldFirstName: "First name",
     fieldLastName: "Last name",
     fieldEmail: "Email",
@@ -417,15 +682,15 @@ const content = {
     privateTitle: "Strong properties often move before broad publication",
     privateCopy: "Register to receive suitable opportunities earlier, understand the full purchase budget and make calmer decisions faster.",
     activityKicker: "Team activity",
-    activityTitle: "Life and Work at Immo ALL IN",
+    activityTitle: "Inside IMMO ALL IN",
     activityCopy:
-      "Instagram archive videos show meetings, properties, events, trips and daily team moments. Scroll right and play the videos directly on the page.",
+      "Videos from the Instagram archive show meetings, properties, events and everyday work behind the scenes. Scroll right and play the clips directly on the page.",
     activityCardLabel: "Video",
     aboutVideoLabel: "Video",
-    aboutVideoCaption: "From the Immo ALL IN archive",
+    aboutVideoCaption: "From the IMMO ALL IN archive",
     benefitsKicker: "Full-cycle support",
     benefitsTitle: "One team for search, transaction and next steps",
-    propertiesKicker: "Properties and directions",
+    propertiesKicker: "Properties and advisory areas",
     propertiesTitle: "Current opportunities from Immo ALL IN materials",
     propertiesCta: "Request selection",
     processKicker: "Buying in Austria explained",
@@ -465,11 +730,11 @@ const content = {
     ownerComment: "Comment",
     ownerSubmit: "Get an initial property valuation",
     socialKicker: "Profile materials",
-    socialTitle: "How Immo ALL IN explains the market and shows the team at work",
+    socialTitle: "How IMMO ALL IN explains the market and shows the team at work",
     aboutKicker: "Meet Immo ALL IN",
     aboutTitle: "The client is not left alone",
     aboutCopy:
-      "Immo ALL IN grew from lived experience: when someone buys, sells or invests, they need more than a list of options. They need a team that explains, coordinates and moves the process to a result. Goal, budget, risks, documents, negotiations and next steps are turned into a clear plan.",
+      "IMMO ALL IN was shaped by practical experience: buyers, owners and investors need more than a list of options. They need a team that explains the steps, coordinates the details and turns goals, budget, risks, documents and negotiations into a clear plan.",
     contactTitle: "Immo ALL IN contacts",
     contactIntro: "The main contact channels are the Immo ALL IN profile and the phone number listed in the profile data.",
     contactInstagramLabel: "Profile",
@@ -513,11 +778,11 @@ const content = {
     footerUnsubscribe: "Newsletter unsubscribe",
     sourceNote:
       "Visual materials and messaging were adapted from the Immo ALL IN Instagram archive. Legal and cost guidance is general and must be checked before launch.",
-    footerCopy: "Real estate in Austria with clear support for buying, investing, renting and owners.",
+    footerCopy: "Real estate in Austria with clear guidance for buyers, investors, tenants and owners.",
     stickyCta: "Get Early Access",
-    thanksLead: "Done. Your request was saved in this prototype; next step is to refine the matching criteria.",
-    thanksOwner: "Thank you. The property was saved in this prototype and the team will contact you with the next step.",
-    thanksExtended: "Great, the additional answers were saved.",
+    thanksLead: "Thank you. Your enquiry has been saved; the next step is to refine the search criteria.",
+    thanksOwner: "Thank you. The property details have been saved and the team will contact you about the next step.",
+    thanksExtended: "Thank you. The additional details have been saved.",
     deliveryError: "The data was saved in the browser, but delivery to the external system failed. Please check the form connection.",
     requestDetails: "Request details",
     bookViewing: "Book viewing",
@@ -579,8 +844,8 @@ const content = {
         title: "International investment projects",
         price: "from EUR 300,000",
         meta: ["developers", "yield", "long horizon"],
-        status: "Investment direction",
-        logic: "An additional direction from Immo ALL IN materials: projects outside Austria are reviewed through entry budget, rules, risks and holding strategy.",
+        status: "Investment focus",
+        logic: "An additional investment focus from IMMO ALL IN materials: projects outside Austria are reviewed by entry budget, rules, risks and holding strategy.",
         image: "assets/instagram/team-event.jpg",
         imagePosition: "center 18%",
       },
@@ -599,7 +864,7 @@ const content = {
       ["Relocation to Austria", "Focus on family, school, district, transport and daily life."],
       ["Investors", "Focus on yield, liquidity, rent and long-term holding."],
     ],
-    investmentMetrics: ["Possible rent", "Gross yield", "Vacancy risk", "District liquidity", "Renovation risk", "Resale", "Long-term demand", "Risk level"],
+    investmentMetrics: ["Possible rent", "Gross yield", "Vacancy risk", "Location liquidity", "Renovation risk", "Resale", "Long-term demand", "Risk level"],
     proof: [
       {
         label: "Post",
@@ -607,13 +872,13 @@ const content = {
         copy: "The material explains why a beautiful property alone does not guarantee a good transaction: documents, structure, taxes, timing and strategy matter.",
         media: "assets/instagram/myths-cover.jpg",
         mediaPosition: "center",
-        visualTitle: "3 Real Estate Myths That Get in the Way of Good Decisions",
+        visualTitle: "3 Real Estate Myths That Get in the Way of Better Decisions",
         visualCopy: "And what actually matters in a transaction.",
       },
       {
         label: "Material",
         title: "Investing abroad",
-        copy: "The material starts with the right question: country, budget, ownership rules, taxes, liquidity and exit strategy matter more than emotion.",
+        copy: "It starts with the right questions: country, budget, ownership rules, taxes, liquidity and exit strategy matter more than emotion.",
         media: "assets/instagram/invest-abroad-question.jpg",
         mediaPosition: "center",
         visualTitle: "Would you invest in property abroad?",
@@ -622,15 +887,15 @@ const content = {
       {
         label: "Material",
         title: "Buying, renting and investing",
-        copy: "Immo ALL IN works with different client scenarios and places special value on private opportunities that are not publicly available.",
+        copy: "IMMO ALL IN works with different client scenarios and places special value on private opportunities that are not publicly available.",
         media: "assets/instagram/immo-team-offmarket.jpg",
         mediaPosition: "center",
-        visualTitle: "Our Immo team works with buying, renting and investments",
+        visualTitle: "The IMMO team works across buying, renting and investment",
         visualCopy: "Especially with exclusive and off-market properties that are not publicly available.",
       },
       {
         label: "Material",
-        title: "Cyprus as an investment direction",
+        title: "Cyprus as an investment location",
         copy: "One example of the international investment view: country, taxes, market dynamics and a clear entry scenario for investors.",
         media: "assets/instagram/cyprus-investor-country.jpg",
         mediaPosition: "center",
@@ -678,10 +943,13 @@ const content = {
     navBuying: "Kaufprozess",
     navCalculator: "Kosten",
     navOwners: "Eigentümer",
+    navAbout: "Über uns",
+    navContacts: "Kontakt",
     heroEyebrow: "Vormerkliste für Kaufinteressenten · Wien · Österreich",
     heroTitle: "Immobilien in Österreich klar, transparent und begleitet kaufen",
     heroSubtitle:
       "Immo ALL IN begleitet von der Idee und Objektsuche bis zu Besichtigung, Kostenplanung, Abstimmung der nächsten Schritte und Unterstützung im Kaufprozess.",
+    heroSubtitleNote: "Persönlich. Vertraulich. Verlässlich in jeder Phase.",
     heroPrimary: "Frühzeitigen Zugang erhalten",
     heroSecondary: "Aktuelle Objekte ansehen",
     heroFormLabel: "Vormerkliste für Kaufinteressenten",
@@ -689,7 +957,7 @@ const content = {
     heroMicrocopy: "Registrierte Kundinnen und Kunden erhalten neue Objekte und Vorabangebote vor der breiten Veröffentlichung.",
     profileBioLabel: "Profil von Immo ALL IN",
     profileBio: "Immobilien in Österreich: kaufen, mieten, investieren, verkaufen und umfassend begleiten lassen.",
-    profileCta: "Profil anschreiben",
+    profileCta: "Auf Instagram schreiben",
     fieldFirstName: "Vorname",
     fieldLastName: "Nachname",
     fieldEmail: "E-Mail",
@@ -712,14 +980,14 @@ const content = {
     scenarioTitle: "Was möchten Sie tun?",
     privateKicker: "Vormerkliste für Kaufinteressenten",
     privateTitle: "Starke Objekte sind oft vor der breiten Veröffentlichung vergeben",
-    privateCopy: "Registrieren Sie sich, um passende Angebote früher zu erhalten, das vollständige Kaufbudget zu verstehen und schneller ruhig zu entscheiden.",
+    privateCopy: "Registrieren Sie sich, um passende Angebote früher zu erhalten, das Kaufbudget besser einzuschätzen und Entscheidungen mit mehr Ruhe zu treffen.",
     activityKicker: "Teamaktivität",
-    activityTitle: "Leben und Arbeit bei Immo ALL IN",
+    activityTitle: "Einblicke in IMMO ALL IN",
     activityCopy:
-      "Videos aus dem Instagram-Archiv zeigen Termine, Objekte, Veranstaltungen, Reisen und Arbeitsmomente des Teams. Scrollen Sie nach rechts und starten Sie die Videos direkt auf der Seite.",
+      "Videos aus dem Instagram-Archiv zeigen Termine, Objekte, Veranstaltungen und Arbeitsmomente des Teams. Scrollen Sie nach rechts und starten Sie die Clips direkt auf der Seite.",
     activityCardLabel: "Video",
     aboutVideoLabel: "Video",
-    aboutVideoCaption: "Aus dem Archiv von Immo ALL IN",
+    aboutVideoCaption: "Aus dem Archiv von IMMO ALL IN",
     benefitsKicker: "Umfassende Begleitung",
     benefitsTitle: "Ein Team für Suche, Transaktion und nächste Schritte",
     propertiesKicker: "Objekte und Schwerpunkte",
@@ -747,7 +1015,7 @@ const content = {
     investmentKicker: "Anlageperspektive",
     investmentTitle: "Eine Immobilie sollte schön sein und zugleich als Vermögenswert Sinn ergeben",
     investmentCopy:
-      "Das Team prüft Einstiegspreis, mögliche Miete, Lage-Liquidität, Kosten, Sanierungsrisiko und das langfristige Halteszenario.",
+      "Das Team prüft Einstiegspreis, mögliche Miete, Liquidität der Lage, Kosten, Sanierungsrisiko und das langfristige Halteszenario.",
     ownersKicker: "Für Eigentümer",
     ownersTitle: "Möchten Sie verkaufen oder vermieten?",
     ownersCopy: "Immo ALL IN präsentiert Ihr Objekt der passenden Zielgruppe: Käufern, Mietern, Kapitalanlegern, internationaler Kundschaft und dem lokalen Markt.",
@@ -762,11 +1030,11 @@ const content = {
     ownerComment: "Kommentar",
     ownerSubmit: "Erste Objekteinschätzung erhalten",
     socialKicker: "Materialien aus dem Profil",
-    socialTitle: "Wie Immo ALL IN den Markt erklärt und Teamarbeit zeigt",
+    socialTitle: "Wie IMMO ALL IN den Markt erklärt und Einblicke in die Arbeit gibt",
     aboutKicker: "Über Immo ALL IN",
     aboutTitle: "Der Kunde bleibt nicht allein",
     aboutCopy:
-      "Immo ALL IN entstand aus praktischer Erfahrung: Wer kauft, verkauft oder investiert, braucht mehr als eine Liste von Optionen. Er braucht ein Team, das erklärt, koordiniert und den Prozess zum Ergebnis führt. Ziel, Budget, Risiken, Unterlagen, Verhandlungen und nächste Schritte werden zu einem klaren Plan.",
+      "IMMO ALL IN entstand aus praktischer Erfahrung: Wer kauft, verkauft oder investiert, braucht mehr als eine Liste von Optionen. Entscheidend ist ein Team, das Schritte erklärt, Details koordiniert und Ziele, Budget, Risiken, Unterlagen und Verhandlungen in einen klaren Plan übersetzt.",
     contactTitle: "Kontakte von Immo ALL IN",
     contactIntro: "Die wichtigsten Kontaktwege sind das Profil von Immo ALL IN und die in den Profildaten angeführte Telefonnummer.",
     contactInstagramLabel: "Profil",
@@ -809,12 +1077,12 @@ const content = {
     footerTerms: "Nutzungsbedingungen",
     footerUnsubscribe: "Abmeldung vom E-Mail-Verteiler",
     sourceNote:
-      "Bildmaterial und Botschaften wurden aus dem Instagram-Archiv von Immo ALL IN adaptiert. Rechtliche Hinweise und Kostenangaben sind allgemein und vor Veröffentlichung zu prüfen.",
-    footerCopy: "Immobilien in Österreich mit klarer Begleitung für Kauf, Kapitalanlage, Miete sowie Eigentümerinnen und Eigentümer.",
+      "Bildmaterial und Texte wurden aus dem Instagram-Archiv von IMMO ALL IN adaptiert. Rechtliche Hinweise und Kostenangaben sind allgemein und vor Veröffentlichung zu prüfen.",
+    footerCopy: "Immobilien in Österreich mit klarer Beratung für Käufer, Kapitalanleger, Mieter und Eigentümer.",
     stickyCta: "Frühzugang erhalten",
-    thanksLead: "Erledigt. Die Anfrage wurde in diesem Prototyp gespeichert; als Nächstes werden die Suchkriterien präzisiert.",
-    thanksOwner: "Danke. Das Objekt wurde in diesem Prototyp gespeichert und das Team meldet sich mit dem nächsten Schritt.",
-    thanksExtended: "Sehr gut, die zusätzlichen Antworten wurden gespeichert.",
+    thanksLead: "Vielen Dank. Ihre Anfrage wurde gespeichert; im nächsten Schritt werden die Suchkriterien präzisiert.",
+    thanksOwner: "Vielen Dank. Die Objektdaten wurden gespeichert und das Team meldet sich zum nächsten Schritt.",
+    thanksExtended: "Vielen Dank. Die zusätzlichen Angaben wurden gespeichert.",
     deliveryError: "Die Daten wurden im Browser gespeichert, aber die Übertragung an das externe System ist fehlgeschlagen. Bitte prüfen Sie die Formularanbindung.",
     requestDetails: "Einzelheiten anfragen",
     bookViewing: "Besichtigung buchen",
@@ -832,7 +1100,7 @@ const content = {
     trust: ["Wien und Österreich", "Russisch · Englisch · Deutsch", "Kauf · Miete · Kapitalanlage", "Vorabzugang"],
     scenarios: [
       ["Kauf", "Ich möchte kaufen", "Für Wohnungen, Häuser oder Familienwohnsitz in Wien und Österreich."],
-      ["Kapitalanlage", "Ich möchte investieren", "Für Rendite, Lage-Liquidität und langfristige Anlagestrategie."],
+      ["Kapitalanlage", "Ich möchte investieren", "Für Rendite, Liquidität der Lage und langfristige Anlagestrategie."],
       ["Miete", "Ich möchte mieten", "Für Wohnungs- oder Haussuche mit klarer Struktur und schnellem Kontakt."],
       ["Eigentümer", "Ich möchte verkaufen oder vermieten", "Für Eigentümer, die Bewertung, Vorbereitung und die richtige Zielgruppe benötigen."],
     ],
@@ -896,7 +1164,7 @@ const content = {
       ["Übersiedlung nach Österreich", "Fokus auf Familie, Schule, Bezirk, Verkehr und Alltag."],
       ["Kapitalanleger", "Fokus auf Rendite, Liquidität, Miete und langfristiges Halten."],
     ],
-    investmentMetrics: ["Mögliche Miete", "Bruttorendite", "Leerstandsrisiko", "Lage-Liquidität", "Sanierungsrisiko", "Wiederverkauf", "Langfristige Nachfrage", "Risikostufe"],
+    investmentMetrics: ["Mögliche Miete", "Bruttorendite", "Leerstandsrisiko", "Liquidität der Lage", "Sanierungsrisiko", "Wiederverkauf", "Langfristige Nachfrage", "Risikostufe"],
     proof: [
       {
         label: "Beitrag",
@@ -904,13 +1172,13 @@ const content = {
         copy: "Der Beitrag erklärt, warum ein schönes Objekt allein keine gute Transaktion garantiert: Unterlagen, Struktur, Steuern, Zeitplan und Strategie zählen.",
         media: "assets/instagram/myths-cover.jpg",
         mediaPosition: "center",
-        visualTitle: "3 Immobilienmythen, die gute Entscheidungen erschweren",
+        visualTitle: "3 Immobilienmythen, die bessere Entscheidungen erschweren",
         visualCopy: "Und worauf es bei einer Transaktion wirklich ankommt.",
       },
       {
         label: "Material",
         title: "Auslandsinvestitionen",
-        copy: "Der Beitrag stellt die richtige Einstiegsfrage: Land, Budget, Eigentumsregeln, Steuern, Liquidität und Exit-Strategie sind wichtiger als Emotion.",
+        copy: "Der Beitrag stellt die richtigen Einstiegsfragen: Land, Budget, Eigentumsregeln, Steuern, Liquidität und Verkaufsstrategie zählen mehr als Emotion.",
         media: "assets/instagram/invest-abroad-question.jpg",
         mediaPosition: "center",
         visualTitle: "Würden Sie in Immobilien im Ausland investieren?",
@@ -919,19 +1187,19 @@ const content = {
       {
         label: "Material",
         title: "Kauf, Miete und Kapitalanlage",
-        copy: "Immo ALL IN arbeitet mit verschiedenen Kundenszenarien und legt besonderen Wert auf private Angebote, die nicht öffentlich verfügbar sind.",
+        copy: "IMMO ALL IN arbeitet mit unterschiedlichen Kundenszenarien und legt besonderen Wert auf private Angebote, die nicht öffentlich verfügbar sind.",
         media: "assets/instagram/immo-team-offmarket.jpg",
         mediaPosition: "center",
-        visualTitle: "Unser Immo-Team begleitet Kauf, Miete und Kapitalanlage",
-        visualCopy: "Vor allem mit exklusiven Off-Market-Objekten, die nicht öffentlich verfügbar sind.",
+        visualTitle: "Das IMMO Team begleitet Kauf, Miete und Kapitalanlage",
+        visualCopy: "Vor allem mit diskreten Objekten, die nicht öffentlich verfügbar sind.",
       },
       {
         label: "Material",
-        title: "Zypern als Investitionsrichtung",
-        copy: "Ein Beispiel für den internationalen Anlageblick: Land, Steuern, Marktdynamik und ein klarer Einstieg für Investoren.",
+        title: "Zypern als Anlagestandort",
+        copy: "Ein Beispiel für den internationalen Anlageblick: Land, Steuern, Marktdynamik und ein klarer Einstieg für Kapitalanleger.",
         media: "assets/instagram/cyprus-investor-country.jpg",
         mediaPosition: "center",
-        visualTitle: "Zypern zieht Investoren an",
+        visualTitle: "Zypern zieht Kapitalanleger an",
         visualCopy: "EU-Mitgliedschaft, attraktive Steuern und ein wachsender Immobilienmarkt.",
       },
     ],
@@ -952,22 +1220,741 @@ const content = {
         number: "03",
         question: "Und wenn jetzt nicht der beste Zeitpunkt ist?",
         answer:
-          "Diese Frage stellen sich alle. Den perfekten Moment gibt es nicht. Es gibt einen klaren Plan, Zahlen und ein Szenario, bei dem die Entscheidung weniger Angst macht und logisch wird.",
+          "Diese Frage stellen sich viele. Den perfekten Moment gibt es selten. Entscheidend sind ein klarer Plan, belastbare Zahlen und ein Szenario, in dem die Entscheidung nachvollziehbar wird.",
       },
     ],
   },
 };
+
+const contentOverrides = {
+  ru: {
+    title: "IMMO ALL IN - Недвижимость и инвестиции в Австрии",
+    heroImageAlt: "Недвижимость и инвестиции в Австрии",
+    processImageAlt: "Основательница IMMO ALL IN в офисе",
+    ownersImageAlt: "Сопровождение собственников недвижимости",
+    contactImageAlt: "Подход IMMO ALL IN",
+    navProperties: "Объекты",
+    navBuying: "Покупка",
+    navCalculator: "Расходы",
+    navOwners: "Собственникам",
+    heroEyebrow: "Недвижимость и инвестиции в Австрии",
+    heroTitle: "IMMO ALL IN",
+    heroSubtitle: "Недвижимость и инвестиции в Австрии с профессиональным сопровождением.",
+    heroSubtitleNote: "Индивидуальный подход. Конфиденциальность. Надежность на каждом этапе.",
+    heroPrimary: "Написать в WhatsApp",
+    heroSecondary: "Задать вопрос",
+    heroFormLabel: "Ваш запрос",
+    heroFormTitle: "Персональная консультация по недвижимости и инвестициям в Австрии.",
+    heroMicrocopy: "Ваш запрос будет обработан конфиденциально и индивидуально.",
+    heroConsentText: "Отправляя форму, вы соглашаетесь на обработку персональных данных.",
+    profileBioLabel: "Профиль IMMO ALL IN",
+    profileBio: "Недвижимость в Австрии: покупка, аренда, инвестиции, продажа и сопровождение полного цикла.",
+    profileCta: "Написать в профиль",
+    fieldPhone: "Телефон / WhatsApp",
+    fieldEmail: "Электронная почта",
+    goalAria: "Направление",
+    goalBuy: "Покупка",
+    goalRent: "Аренда",
+    goalInvest: "Инвестиции",
+    goalSell: "Продажа",
+    goalOffMarket: "Закрытые объекты",
+    consentProcessing: "Согласие на обработку персональных данных.",
+    formSubmit: "Отправить запрос",
+    scenarioKicker: "Направления сопровождения",
+    scenarioTitle: "Как мы можем быть полезны",
+    privateKicker: "Процесс сопровождения",
+    privateTitle: "Как проходит покупка недвижимости",
+    privateTitleHighlight: "покупка",
+    privateCopy:
+      "IMMO ALL IN сопровождает клиента на каждом этапе сделки — от первого запроса до завершения покупки и передачи объекта.",
+    privateCta: "Назначить консультацию",
+    privateTrust: "Каждый запрос рассматривается конфиденциально.",
+    benefitsKicker: "Как проходит сопровождение",
+    benefitsTitle: "Спокойная структура вместо хаоса",
+    propertiesKicker: "Объекты",
+    propertiesTitle: "IMMO ALL IN предложения",
+    propertiesCta: "Оставить запрос",
+    processKicker: "IMMO ALL IN · Покупка недвижимости в Австрии",
+    processTitle: "Покупка недвижимости в Австрии",
+    processSubtitle: "с профессиональным сопровождением",
+    processStageTitle: "Этапы сопровождения",
+    processNote: "Информация носит общий характер и предоставляется в рамках консультационного сопровождения.",
+    calculatorKicker: "IMMO ALL IN · Покупка недвижимости в Австрии",
+    calculatorTitle: "Предварительная оценка бюджета покупки",
+    calculatorCopy: "Оценка структуры расходов при покупке недвижимости в Австрии.",
+    calculatorTrustSecure: "Конфиденциально и безопасно",
+    calculatorTrustPersonal: "Индивидуальный подход и личное сопровождение",
+    calcFormTitle: "Предварительный расчет",
+    calcFormSubtitle: "Введите основные параметры объекта",
+    calcPrice: "Цена объекта",
+    calcObjectType: "Тип недвижимости",
+    calcFinancing: "Финансирование",
+    calcBroker: "Посредническая комиссия",
+    calcLanguage: "Язык консультации",
+    calcCta: "Получить персональную консультацию",
+    calculatorTrust: "Команда IMMO ALL IN свяжется с вами для индивидуального сопровождения сделки.",
+    financingNone: "Без финансирования",
+    financingMortgage: "Ипотечное сопровождение",
+    typeApartment: "Квартира",
+    typeHouse: "Дом",
+    typeVilla: "Вилла / Дом",
+    typeCommercial: "Коммерческая недвижимость",
+    buyersKicker: "Для иностранных покупателей",
+    buyersTitle: "Покупка недвижимости в Австрии уверенно и без лишних сложностей",
+    buyersCopy: "Правила покупки зависят от гражданства, статуса проживания и федеральной земли.",
+    buyersCta: "Получить консультацию",
+    investmentKicker: "Для инвесторов",
+    investmentTitle: "Недвижимость как стратегия капитала",
+    investmentCopy:
+      "Инвестиционное решение должно быть взвешенным и обоснованным. Мы анализируем не только объект, но и его потенциал в долгосрочной перспективе.",
+    investmentStrategyTitle: "Нужна персональная стратегия инвестирования?",
+    investmentStrategyCopy: "Мы поможем оценить объект, рассчитать доходность и сопроводим сделку на каждом этапе.",
+    investmentCta: "Получить консультацию",
+    ownersKicker: "IMMO ALL IN · Для собственников",
+    ownersTitle: "Продажа и аренда недвижимости с профессиональным сопровождением",
+    ownersCopy:
+      "Сопровождение продажи и аренды недвижимости в Австрии для частных собственников и инвесторов.",
+    ownerFormTitle: "Персональный запрос",
+    ownerFormCopy:
+      "Оставьте информацию об объекте, и команда IMMO ALL IN свяжется с вами для дальнейшего сопровождения.",
+    ownerFirstNamePlaceholder: "Ваше имя",
+    ownerLastNamePlaceholder: "Ваша фамилия",
+    ownerEmailPlaceholder: "Ваша электронная почта",
+    ownerPhonePlaceholder: "Ваш номер телефона",
+    ownerPropertyTypePlaceholder: "Выберите тип объекта",
+    ownerDistrictPlaceholder: "Локация или район",
+    ownerAreaPlaceholder: "Площадь объекта",
+    ownerGoalPlaceholder: "Выберите цель",
+    ownerCommentPlaceholder: "Дополнительная информация об объекте",
+    ownerPhotoUploadText: "Загрузить фотографии объекта",
+    ownerPhotoUploadHint: "Перетащите файлы сюда или выберите на устройстве",
+    ownerDistrict: "Локация объекта",
+    ownerArea: "Площадь, м²",
+    ownerSubmit: "Отправить запрос",
+    ownerMicrocopy: "Каждый запрос рассматривается индивидуально.",
+    aboutKicker: "Подход IMMO ALL IN",
+    aboutTitle: "Люди. Экспертиза. Стратегия. Результат.",
+    aboutCopy:
+      "IMMO ALL IN сопровождает сделки с недвижимостью в Австрии, объединяя стратегию, аналитику и индивидуальный подход. Мы работаем в интересах клиента, обеспечивая качество, прозрачность и долгосрочный результат.",
+    aboutCopyLead:
+      "IMMO ALL IN сопровождает сделки с недвижимостью в Австрии, объединяя стратегию, аналитику и индивидуальный подход.",
+    aboutCopyTail: "Мы работаем в интересах клиента, обеспечивая качество, прозрачность и долгосрочный результат.",
+    aboutPrinciplesKicker: "Наши ключевые принципы",
+    aboutCtaTitle: "Персональная консультация",
+    aboutCtaText: "Обсудим ваши цели и подберем оптимальную стратегию инвестирования.",
+    aboutCtaButton: "Назначить встречу",
+    contactsKicker: "Подход IMMO ALL IN",
+    contactsTitle: "Контакты",
+    contactsCopy:
+      "Свяжитесь с командой IMMO ALL IN для обсуждения покупки, продажи и инвестиционной недвижимости в Австрии.",
+    contactAccent: "Персональный подход.\nКонфиденциальность.\nРезультат.",
+    contactTitle: "Свяжитесь с нами",
+    contactIntro: "Свяжитесь с командой IMMO ALL IN для обсуждения недвижимости в Австрии.",
+    contactEmailLabel: "Электронная почта",
+    contactAddressLabel: "Адрес",
+    contactParkingLabel: "Парковка",
+    contactParkingText: "Общественная парковка расположена рядом с офисом вдоль дороги. Оплатить можно с помощью приложения HANDYPARKEN.",
+    contactBookButton: "Назначить встречу",
+    contactMapPoint: "Erzherzog-Karl-Straße 25 / Top 1, 1220 Wien, Austria",
+    contactMapButton: "Открыть локацию",
+    contactMeetingTitle: "Встречи проводятся:",
+    contactMeetingItem1: "по предварительной записи",
+    contactMeetingItem2: "онлайн",
+    contactMeetingItem3: "в офисе в Вене",
+    contactMeetingCopy: "Мы ценим ваше время и обеспечиваем максимальную конфиденциальность.",
+    leadKicker: "Персональный запрос",
+    leadTitle: "Задайте вопрос команде IMMO ALL IN",
+    leadCopy: "Оставьте контактные данные, и мы свяжемся с вами для персональной консультации.",
+    footerCopy: "Вена, Австрия · +43 660 7793151 · office@immoallin.com",
+    sourceNote: "Юридическая информация, политика конфиденциальности и условия использования доступны в подвале сайта.",
+    stickyCta: "Отправить запрос",
+    thanksLead: "Благодарим за обращение. Команда IMMO ALL IN свяжется с вами в ближайшее время.",
+    thanksOwner: "Благодарим за обращение. Команда IMMO ALL IN свяжется с вами в ближайшее время.",
+    thanksExtended: "Спасибо. Дополнительная информация сохранена.",
+    requestDetails: "Оставить запрос",
+    bookViewing: "Назначить встречу",
+    locked: "Фотографии, документы и детали объекта будут добавлены после подготовки объектной витрины.",
+    costLabels: {
+      purchase: "Стоимость объекта",
+      transfer: "Налог на приобретение · 3,5%",
+      land: "Регистрация права собственности · 1,1%",
+      broker: "Посредническая комиссия · 3% + 20% НДС",
+      notary: "Ориентировочные расходы на сопровождение сделки",
+      mortgage: "Ипотечное сопровождение",
+      total: "Ориентировочный общий бюджет",
+      note: "Расчет предварительный и не является юридической, налоговой или финансовой консультацией.",
+    },
+    scenarios: [
+      ["01", "Покупка недвижимости", "Подбор объектов, юридическая проверка, сопровождение сделки и координация всех этапов покупки в Австрии."],
+      ["02", "Инвестиционная недвижимость", "Объекты с фокусом на доходность, стратегию, ликвидность и долгосрочную ценность актива."],
+      ["03", "Аренда недвижимости", "Подбор объектов для проживания с учетом ваших требований и полное сопровождение процесса аренды."],
+      ["04", "Продажа и сопровождение собственников", "Подготовка объекта к продаже, стратегия реализации, работа с покупателями и сопровождение сделки."],
+    ],
+    privateBenefits: [
+      ["01", "Персональная консультация", "Определяем ваши цели, бюджет и стратегию покупки."],
+      ["02", "Подбор объектов", "Формируем индивидуальную подборку недвижимости с учетом ваших приоритетов."],
+      ["03", "Аналитика и проверка", "Проверяем объект, документацию, юридические аспекты и инвестиционную логику."],
+      ["04", "Координация сделки", "Сопровождаем переговоры, нотариальный процесс, финансирование и взаимодействие сторон."],
+      ["05", "Завершение покупки", "Подписываем документы, передаем объект и продолжаем сопровождение после сделки."],
+    ],
+    benefits: [
+      ["01", "Консультация", "Фиксируем цель, бюджет, сроки и ключевые ограничения."],
+      ["02", "Стратегия", "Определяем лучший сценарий покупки, аренды, продажи или инвестирования."],
+      ["03", "Подбор", "Отбираем объекты и возможности под реальные цели клиента."],
+      ["04", "Сопровождение", "Координируем процесс, документы, просмотры и коммуникацию."],
+    ],
+    properties: [
+      {
+        title: "Объект 01",
+        price: "в подготовке",
+        meta: ["покупка", "Вена", "по запросу"],
+        status: "Скоро",
+        logic: "Здесь будет размещен первый объект после подготовки фотографий, описания и статуса доступности.",
+        image: "assets/Фон 3. Как проходит покупка.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Объект 02",
+        price: "в подготовке",
+        meta: ["инвестиции", "Австрия", "по запросу"],
+        status: "Скоро",
+        logic: "Место для инвестиционного объекта с краткой логикой, параметрами и возможностью запросить детали.",
+        image: "assets/Фон 7. Инвесторам.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Объект 03",
+        price: "в подготовке",
+        meta: ["аренда", "продажа", "по запросу"],
+        status: "Скоро",
+        logic: "Место для третьего объекта. Фото, параметры и описание будут добавлены после готовности материалов.",
+        image: "assets/Фон 8. Собственникам.png",
+        imagePosition: "center",
+      },
+    ],
+    process: [
+      ["Определение задачи", "Подбор стратегии покупки с учетом целей и бюджета."],
+      ["Проверка статуса покупателя", "Анализ юридических и организационных условий сделки в Австрии."],
+      ["Подбор объектов", "Подбор объектов под запрос и инвестиционные цели."],
+      ["Организация просмотров", "Сопровождение на просмотрах и профессиональная оценка объекта."],
+      ["Расчет полной стоимости", "Налоги, регистрация, сопровождение сделки и сопутствующие расходы."],
+      ["Координация сделки", "Сопровождение процесса до завершения покупки и регистрации объекта."],
+    ],
+    buyers: [
+      ["Граждане ЕС/ЕЭЗ и Швейцарии", "Покупка недвижимости обычно осуществляется на тех же условиях, что и для местных резидентов."],
+      ["Покупатели из других стран", "В отдельных случаях требуется разрешение компетентного органа. Мы сопровождаем процесс получения."],
+      ["Переезд в Австрию", "Учитываем инфраструктуру, школу, транспорт и повседневный комфорт для вас и вашей семьи."],
+      ["Инвестиционный подход", "Анализируем ликвидность, доходность, арендный потенциал и структуру расходов."],
+    ],
+    investmentMetrics: [
+      ["Доходность", "Оценка текущей и прогнозной доходности с учетом ключевых факторов."],
+      ["Ликвидность района", "Анализ спроса, ограничений предложения и потенциала роста стоимости."],
+      ["Риск простоя", "Вероятность периода простоя при аренде и способы минимизации."],
+      ["Потенциал роста", "Перспективы увеличения стоимости объекта в средне- и долгосрочной перспективе."],
+      ["Расходы", "Структура затрат, налоги, сборы и возможные дополнительные расходы."],
+      ["Возможная аренда", "Потенциал и востребованность объекта на рынке аренды, уровень арендных ставок."],
+      ["Перепродажа", "Легкость выхода из актива и прогнозируемый спрос при продаже."],
+      ["Уровень риска", "Оценка рыночных, правовых и экономических рисков, влияющих на инвестицию."],
+    ],
+    principles: [
+      ["01", "Интересы клиента", "Каждое решение принимается исходя из ваших целей и интересов."],
+      ["02", "Прозрачность", "Честность и открытость на каждом этапе сотрудничества."],
+      ["03", "Экспертиза", "Глубокое понимание рынка, аналитика и доступ к закрытым возможностям."],
+      ["04", "Результат", "Мы отвечаем за качество сопровождения и финансовый результат."],
+    ],
+  },
+  en: {
+    title: "IMMO ALL IN - Real Estate Advisory in Austria",
+    heroImageAlt: "Real estate and investments in Austria",
+    processImageAlt: "Buying property in Austria",
+    ownersImageAlt: "Support for property owners in Austria",
+    contactImageAlt: "The IMMO ALL IN approach",
+    navProperties: "Properties",
+    navBuying: "Buying",
+    navCalculator: "Costs",
+    navOwners: "Owners",
+    navAbout: "About",
+    navContacts: "Contacts",
+    heroEyebrow: "Real Estate and Investments in Austria",
+    heroTitle: "IMMO ALL IN",
+    heroSubtitle: "Property and investment advisory in Austria with discreet, professional guidance.",
+    heroSubtitleNote: "Personal approach. Confidential handling. Reliable guidance at every stage.",
+    heroPrimary: "Message on WhatsApp",
+    heroSecondary: "Ask a Question",
+    heroFormLabel: "Your Request",
+    heroFormTitle: "A personal consultation on property and investment opportunities in Austria.",
+    heroMicrocopy: "Your enquiry will be reviewed confidentially and with individual attention.",
+    heroConsentText: "By submitting the form, you consent to the processing of your personal data.",
+    profileBioLabel: "IMMO ALL IN Profile",
+    profileBio: "Real estate in Austria: buying, renting, investing, selling and end-to-end transaction guidance.",
+    profileCta: "Message us on Instagram",
+    fieldPhone: "Phone / WhatsApp",
+    goalAria: "Interest area",
+    goalBuy: "Buying",
+    goalRent: "Renting",
+    goalInvest: "Investment",
+    goalSell: "Selling",
+    goalOffMarket: "Off-market",
+    consentProcessing: "I consent to the processing of my request.",
+    formSubmit: "Send Request",
+    scenarioKicker: "Advisory Areas",
+    scenarioTitle: "How We Can Help",
+    privateKicker: "Advisory Process",
+    privateTitle: "How the Purchase Process Works",
+    privateTitleHighlight: "Purchase",
+    privateCopy:
+      "IMMO ALL IN guides clients through each stage of the transaction, from the first enquiry to purchase completion and handover.",
+    privateCta: "Request a Consultation",
+    privateTrust: "Every enquiry is treated confidentially.",
+    benefitsKicker: "How the Advisory Works",
+    benefitsTitle: "Clear Structure Instead of Uncertainty",
+    propertiesKicker: "Properties",
+    propertiesTitle: "IMMO ALL IN Opportunities",
+    propertiesCta: "Send an Enquiry",
+    processImageAlt: "Founder of IMMO ALL IN in the office",
+    processKicker: "IMMO ALL IN · Buying Property in Austria",
+    processTitle: "Buying Property in Austria",
+    processSubtitle: "with Professional Support",
+    processStageTitle: "Support Stages",
+    processNote: "General information provided as part of advisory support. It does not replace independent legal, tax, financing or notarial advice.",
+    calculatorKicker: "IMMO ALL IN · Buying Property in Austria",
+    calculatorTitle: "Preliminary Purchase Budget",
+    calculatorCopy: "An initial overview of the cost structure involved in buying property in Austria.",
+    calculatorTrustSecure: "Confidential and secure",
+    calculatorTrustPersonal: "Personal guidance tailored to the enquiry",
+    calcFormTitle: "Preliminary Estimate",
+    calcFormSubtitle: "Enter the key property details",
+    calcPrice: "Property price",
+    calcObjectType: "Property type",
+    calcFinancing: "Financing",
+    calcBroker: "Brokerage commission",
+    calcLanguage: "Consultation language",
+    calcCta: "Request a Personal Consultation",
+    calculatorTrust: "The IMMO ALL IN team will contact you to discuss the next steps personally.",
+    financingNone: "No financing",
+    financingMortgage: "Mortgage advisory",
+    typeApartment: "Apartment",
+    typeHouse: "House",
+    typeVilla: "Villa / House",
+    typeCommercial: "Commercial property",
+    buyersKicker: "For International Buyers",
+    buyersTitle: "Buying Property in Austria with Clarity and Confidence",
+    buyersCopy: "Purchase requirements may depend on citizenship, residence status and the federal province.",
+    buyersCta: "Request a Consultation",
+    investmentKicker: "For Investors",
+    investmentTitle: "Real Estate as a Capital Strategy",
+    investmentCopy:
+      "A real estate investment should be carefully assessed. We look beyond the property itself and evaluate its long-term potential.",
+    investmentStrategyTitle: "Looking for a Personal Investment Strategy?",
+    investmentStrategyCopy: "We help assess the property, estimate potential yield and coordinate the transaction step by step.",
+    investmentCta: "Request a Consultation",
+    ownersKicker: "IMMO ALL IN · For Owners",
+    ownersTitle: "Selling or Renting Out Property with Professional Guidance",
+    ownersCopy: "Advisory for private owners and investors who want to sell or rent out property in Austria.",
+    ownerFormTitle: "Personal Request",
+    ownerFormCopy:
+      "Share the property details and the IMMO ALL IN team will contact you about the next steps.",
+    ownerFirstNamePlaceholder: "Your first name",
+    ownerLastNamePlaceholder: "Your last name",
+    ownerEmailPlaceholder: "Your email",
+    ownerPhonePlaceholder: "Your phone number",
+    ownerPropertyTypePlaceholder: "Select property type",
+    ownerDistrictPlaceholder: "Location or district",
+    ownerAreaPlaceholder: "Property size",
+    ownerGoalPlaceholder: "Select goal",
+    ownerCommentPlaceholder: "Additional information about the property",
+    ownerPhotoUploadText: "Upload property photos",
+    ownerPhotoUploadHint: "Drag files here or choose them on your device",
+    ownerDistrict: "Property location",
+    ownerArea: "Area, m²",
+    ownerSubmit: "Send Request",
+    ownerMicrocopy: "Every enquiry is reviewed personally.",
+    aboutKicker: "The IMMO ALL IN Approach",
+    aboutTitle: "People. Expertise. Strategy. Result.",
+    aboutCopy:
+      "IMMO ALL IN advises on real estate transactions in Austria with strategy, market analysis and a personal approach. We act in the client's best interests, with a focus on quality, transparency and a sustainable outcome.",
+    aboutCopyLead:
+      "IMMO ALL IN advises on real estate transactions in Austria with strategy, market analysis and a personal approach.",
+    aboutCopyTail: "We act in the client's best interests, with a focus on quality, transparency and a sustainable outcome.",
+    aboutPrinciplesKicker: "Our Key Principles",
+    aboutCtaTitle: "Personal Consultation",
+    aboutCtaText: "We will discuss your goals and outline a suitable investment strategy.",
+    aboutCtaButton: "Arrange a Meeting",
+    contactsKicker: "The IMMO ALL IN Approach",
+    contactsTitle: "Contacts",
+    contactsCopy:
+      "Contact the IMMO ALL IN team to discuss buying, selling or investing in property in Austria.",
+    contactAccent: "Personal approach.\nConfidentiality.\nResult.",
+    contactTitle: "Get in Touch",
+    contactIntro: "Contact the IMMO ALL IN team to discuss property in Austria.",
+    contactEmailLabel: "Email",
+    contactAddressLabel: "Address",
+    contactParkingLabel: "Parking",
+    contactParkingText: "Public parking is available along the street near the office. Payment can be made via the HANDYPARKEN app.",
+    contactBookButton: "Arrange a Meeting",
+    contactMapPoint: "Erzherzog-Karl-Strasse 25 / Top 1, 1220 Vienna",
+    contactMapButton: "Open Location",
+    contactMeetingTitle: "Meetings are available:",
+    contactMeetingItem1: "by prior appointment",
+    contactMeetingItem2: "online",
+    contactMeetingItem3: "at the office in Vienna",
+    contactMeetingCopy: "We respect your time and treat every conversation confidentially.",
+    leadKicker: "Personal Request",
+    leadTitle: "Ask the IMMO ALL IN Team",
+    leadCopy: "Leave your contact details and we will get back to you for a personal consultation.",
+    footerCopy: "Vienna, Austria · +43 660 7793151 · office@immoallin.com",
+    sourceNote: "Legal information, privacy policy and terms of use are available in the footer.",
+    stickyCta: "Send an Enquiry",
+    thanksLead: "Thank you for your enquiry. The IMMO ALL IN team will be in touch shortly.",
+    thanksOwner: "Thank you for your enquiry. The IMMO ALL IN team will be in touch shortly.",
+    thanksExtended: "Thank you. The additional information has been saved.",
+    requestDetails: "Send an Enquiry",
+    bookViewing: "Arrange a Meeting",
+    locked: "Photos, documents and property details will be added once the presentation materials are ready.",
+    costLabels: {
+      purchase: "Property price",
+      transfer: "Real estate transfer tax · 3.5%",
+      land: "Land register ownership entry · 1.1%",
+      broker: "Brokerage commission · 3% + 20% VAT",
+      notary: "Estimated costs for contract handling and escrow",
+      mortgage: "Mortgage advisory",
+      total: "Estimated total budget",
+      note: "This is a preliminary estimate and does not constitute legal, tax or financial advice.",
+    },
+    scenarios: [
+      ["01", "Buying Property", "Property search, document review, transaction coordination and guidance through the key purchase stages in Austria."],
+      ["02", "Investment Property", "Properties assessed for yield, strategy, liquidity and long-term asset value."],
+      ["03", "Renting Property", "Residential search based on your requirements, with guidance through the rental process."],
+      ["04", "Selling and Owner Advisory", "Property preparation, sales strategy, buyer communication and transaction coordination."],
+    ],
+    privateBenefits: [
+      ["01", "Personal Consultation", "We clarify your goals, budget and purchase strategy."],
+      ["02", "Property Shortlist", "We prepare a tailored shortlist based on your priorities."],
+      ["03", "Analysis and Review", "We review the property, documents, legal points and investment logic."],
+      ["04", "Transaction Coordination", "We coordinate negotiations, the notarial process, financing and communication between parties."],
+      ["05", "Purchase Completion", "We coordinate signing, handover and any follow-up after the transaction."],
+    ],
+    benefits: [
+      ["01", "Consultation", "We clarify the goal, budget, timeline and key constraints."],
+      ["02", "Strategy", "We outline the most suitable route for buying, renting, selling or investing."],
+      ["03", "Shortlist", "We select properties and opportunities aligned with the client's actual goals."],
+      ["04", "Coordination", "We coordinate the process, documents, viewings and communication."],
+    ],
+    properties: [
+      {
+        title: "Opportunity 01",
+        price: "being prepared",
+        meta: ["buying", "Vienna", "on request"],
+        status: "Coming soon",
+        logic: "The first property will appear here once photos, description and availability have been prepared.",
+        image: "assets/Фон 3. Как проходит покупка.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Opportunity 02",
+        price: "being prepared",
+        meta: ["investment", "Austria", "on request"],
+        status: "Coming soon",
+        logic: "Reserved for an investment property with key parameters, a brief rationale and a clear next step for enquiries.",
+        image: "assets/Фон 7. Инвесторам.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Opportunity 03",
+        price: "being prepared",
+        meta: ["rental", "sale", "on request"],
+        status: "Coming soon",
+        logic: "Reserved for a third property. Photos, parameters and description will be added once ready.",
+        image: "assets/Фон 8. Собственникам.png",
+        imagePosition: "center",
+      },
+    ],
+    process: [
+      ["Clarifying the Objective", "We define the purchase strategy around your goals and budget."],
+      ["Checking Buyer Status", "We review the legal and organisational requirements for the transaction in Austria."],
+      ["Preparing the Shortlist", "We search for properties that match the request and investment goals."],
+      ["Organising Viewings", "We accompany viewings and assess the property professionally."],
+      ["Calculating Total Costs", "Taxes, registration, transaction handling and related expenses are reviewed upfront."],
+      ["Coordinating the Transaction", "We guide the process through purchase completion and property registration."],
+    ],
+    buyers: [
+      ["EU/EEA and Swiss citizens", "Property purchases are usually handled under conditions similar to those for local residents."],
+      ["Third-country buyers", "In certain cases, approval from the competent authority may be required. We assist with the process."],
+      ["Relocation to Austria", "We consider infrastructure, school, transport and daily comfort for you and your family."],
+      ["Investment approach", "We analyse liquidity, yield, rental potential and the cost structure."],
+    ],
+    investmentMetrics: [
+      ["Yield", "Assessment of current and projected yield based on the relevant factors."],
+      ["Location liquidity", "Analysis of demand, supply constraints and potential value growth."],
+      ["Vacancy risk", "Probability of rental vacancy periods and ways to reduce them."],
+      ["Growth potential", "Prospects for value growth in the medium and long term."],
+      ["Costs", "Cost structure, taxes, fees and possible additional expenses."],
+      ["Potential rent", "Rental-market potential, demand for the property and rent level."],
+      ["Resale", "Ease of exiting the asset and expected buyer demand on resale."],
+      ["Risk level", "Assessment of market, legal and economic risks affecting the investment."],
+    ],
+    principles: [
+      ["01", "Client Interests", "Every recommendation is shaped around your goals and priorities."],
+      ["02", "Transparency", "Clear communication at every stage of the cooperation."],
+      ["03", "Expertise", "Market knowledge, analysis and access to discreet opportunities."],
+      ["04", "Outcome", "We focus on the quality of the advisory and the financial result."],
+    ],
+  },
+  de: {
+    title: "IMMO ALL IN - Immobilienberatung in Österreich",
+    heroImageAlt: "Immobilien und Kapitalanlagen in Österreich",
+    processImageAlt: "Immobilienkauf in Österreich",
+    ownersImageAlt: "Begleitung für Immobilieneigentümer in Österreich",
+    contactImageAlt: "Der Ansatz von IMMO ALL IN",
+    navProperties: "Objekte",
+    navBuying: "Kauf",
+    navCalculator: "Kosten",
+    navOwners: "Eigentümer",
+    navAbout: "Über uns",
+    navContacts: "Kontakt",
+    heroEyebrow: "Immobilien und Kapitalanlagen in Österreich",
+    heroTitle: "IMMO ALL IN",
+    heroSubtitle: "Immobilien und Kapitalanlagen in Österreich mit diskreter, professioneller Begleitung.",
+    heroSubtitleNote: "Persönlich. Vertraulich. Verlässlich in jeder Phase.",
+    heroPrimary: "WhatsApp schreiben",
+    heroSecondary: "Frage stellen",
+    heroFormLabel: "Ihre Anfrage",
+    heroFormTitle: "Persönliche Beratung zu Immobilien- und Anlagemöglichkeiten in Österreich.",
+    heroMicrocopy: "Ihre Anfrage wird vertraulich und mit persönlicher Sorgfalt bearbeitet.",
+    heroConsentText: "Mit dem Absenden stimmen Sie der Verarbeitung Ihrer personenbezogenen Daten zu.",
+    profileBioLabel: "Profil von IMMO ALL IN",
+    profileBio: "Immobilien in Österreich: Kauf, Miete, Kapitalanlage, Verkauf und Begleitung bis zum Abschluss.",
+    profileCta: "Auf Instagram schreiben",
+    fieldPhone: "Telefon / WhatsApp",
+    goalAria: "Bereich",
+    goalBuy: "Kauf",
+    goalRent: "Miete",
+    goalInvest: "Kapitalanlage",
+    goalSell: "Verkauf",
+    goalOffMarket: "Diskrete Angebote",
+    consentProcessing: "Ich stimme der Verarbeitung meiner Anfrage zu.",
+    formSubmit: "Anfrage senden",
+    scenarioKicker: "Leistungsbereiche",
+    scenarioTitle: "Wie wir helfen können",
+    privateKicker: "Beratungsprozess",
+    privateTitle: "So läuft der Kaufprozess ab",
+    privateTitleHighlight: "Immobilienkauf",
+    privateCopy:
+      "IMMO ALL IN begleitet Kundinnen und Kunden durch jede Phase der Transaktion, von der ersten Anfrage bis zum Kaufabschluss und zur Übergabe.",
+    privateCta: "Beratung anfragen",
+    privateTrust: "Jede Anfrage wird vertraulich behandelt.",
+    benefitsKicker: "Ablauf der Begleitung",
+    benefitsTitle: "Klare Struktur statt Unsicherheit",
+    propertiesKicker: "Objekte",
+    propertiesTitle: "IMMO ALL IN Immobilienangebote",
+    propertiesCta: "Anfrage senden",
+    processImageAlt: "Gründerin von IMMO ALL IN im Büro",
+    processKicker: "IMMO ALL IN · Immobilienkauf in Österreich",
+    processTitle: "Immobilienkauf in Österreich",
+    processSubtitle: "mit professioneller Begleitung",
+    processStageTitle: "Begleitungsphasen",
+    processNote: "Allgemeine Information im Rahmen der Beratung. Sie ersetzt keine unabhängige rechtliche, steuerliche, notarielle oder finanzielle Beratung.",
+    calculatorKicker: "IMMO ALL IN · Immobilienkauf in Österreich",
+    calculatorTitle: "Vorläufige Einschätzung des Kaufbudgets",
+    calculatorCopy: "Ein erster Überblick über die Kostenstruktur beim Immobilienkauf in Österreich.",
+    calculatorTrustSecure: "Vertraulich und sicher",
+    calculatorTrustPersonal: "Persönliche Beratung passend zu Ihrer Anfrage",
+    calcFormTitle: "Vorläufige Berechnung",
+    calcFormSubtitle: "Geben Sie die wichtigsten Eckdaten des Objekts ein",
+    calcPrice: "Objektpreis",
+    calcObjectType: "Immobilientyp",
+    calcFinancing: "Finanzierung",
+    calcBroker: "Maklerprovision",
+    calcLanguage: "Beratungssprache",
+    calcCta: "Persönliche Beratung anfragen",
+    calculatorTrust: "Das Team von IMMO ALL IN meldet sich, um die nächsten Schritte persönlich zu besprechen.",
+    financingNone: "Ohne Finanzierung",
+    financingMortgage: "Finanzierungsberatung",
+    typeApartment: "Wohnung",
+    typeHouse: "Haus",
+    typeVilla: "Villa / Haus",
+    typeCommercial: "Gewerbeimmobilie",
+    buyersKicker: "Für internationale Käufer",
+    buyersTitle: "Immobilien in Österreich klar und sicher kaufen",
+    buyersCopy: "Die Kaufvoraussetzungen können je nach Staatsbürgerschaft, Aufenthaltsstatus und Bundesland variieren.",
+    buyersCta: "Beratung anfragen",
+    investmentKicker: "Für Kapitalanleger",
+    investmentTitle: "Immobilien als Kapitalstrategie",
+    investmentCopy:
+      "Eine Immobilieninvestition sollte sorgfältig geprüft werden. Wir betrachten nicht nur das Objekt selbst, sondern auch sein langfristiges Potenzial.",
+    investmentStrategyTitle: "Benötigen Sie eine persönliche Anlagestrategie?",
+    investmentStrategyCopy: "Wir unterstützen bei Objektbewertung, Renditeeinschätzung und Koordination der Transaktion.",
+    investmentCta: "Beratung anfragen",
+    ownersKicker: "IMMO ALL IN · Für Eigentümer",
+    ownersTitle: "Immobilien verkaufen oder vermieten mit professioneller Begleitung",
+    ownersCopy: "Beratung für private Eigentümer und Kapitalanleger, die Immobilien in Österreich verkaufen oder vermieten möchten.",
+    ownerFormTitle: "Persönliche Anfrage",
+    ownerFormCopy:
+      "Übermitteln Sie uns die Eckdaten Ihres Objekts. Das Team von IMMO ALL IN meldet sich anschließend zu den nächsten Schritten.",
+    ownerFirstNamePlaceholder: "Ihr Vorname",
+    ownerLastNamePlaceholder: "Ihr Nachname",
+    ownerEmailPlaceholder: "Ihre E-Mail-Adresse",
+    ownerPhonePlaceholder: "Ihre Telefonnummer",
+    ownerPropertyTypePlaceholder: "Objekttyp auswählen",
+    ownerDistrictPlaceholder: "Lage oder Bezirk",
+    ownerAreaPlaceholder: "Fläche des Objekts",
+    ownerGoalPlaceholder: "Ziel auswählen",
+    ownerCommentPlaceholder: "Zusätzliche Informationen zum Objekt",
+    ownerPhotoUploadText: "Objektfotos hochladen",
+    ownerPhotoUploadHint: "Dateien hierher ziehen oder auf dem Gerät auswählen",
+    ownerDistrict: "Objektlage",
+    ownerArea: "Fläche, m²",
+    ownerSubmit: "Anfrage senden",
+    ownerMicrocopy: "Jede Anfrage wird persönlich geprüft.",
+    aboutKicker: "Der Ansatz von IMMO ALL IN",
+    aboutTitle: "Menschen. Expertise. Strategie. Ergebnis.",
+    aboutCopy:
+      "IMMO ALL IN begleitet Immobilientransaktionen in Österreich mit Strategie, Marktanalyse und persönlicher Beratung. Wir handeln im Interesse unserer Kundinnen und Kunden und achten auf Qualität, Transparenz und ein tragfähiges Ergebnis.",
+    aboutCopyLead:
+      "IMMO ALL IN begleitet Immobilientransaktionen in Österreich mit Strategie, Marktanalyse und persönlicher Beratung.",
+    aboutCopyTail: "Wir handeln im Interesse unserer Kundinnen und Kunden und achten auf Qualität, Transparenz und ein tragfähiges Ergebnis.",
+    aboutPrinciplesKicker: "Unsere wichtigsten Prinzipien",
+    aboutCtaTitle: "Persönliche Beratung",
+    aboutCtaText: "Wir besprechen Ihre Ziele und skizzieren eine passende Anlagestrategie.",
+    aboutCtaButton: "Termin vereinbaren",
+    contactsKicker: "Der Ansatz von IMMO ALL IN",
+    contactsTitle: "Kontakt",
+    contactsCopy:
+      "Kontaktieren Sie das Team von IMMO ALL IN, um Immobilienkauf, Verkauf oder Kapitalanlage in Österreich zu besprechen.",
+    contactAccent: "Persönlicher Ansatz.\nVertraulichkeit.\nErgebnis.",
+    contactTitle: "Nehmen Sie Kontakt auf",
+    contactIntro: "Kontaktieren Sie das Team von IMMO ALL IN, um Immobilien in Österreich zu besprechen.",
+    contactEmailLabel: "E-Mail",
+    contactAddressLabel: "Adresse",
+    contactParkingLabel: "Parken",
+    contactParkingText: "Öffentliche Parkplätze befinden sich entlang der Straße in der Nähe des Büros. Die Bezahlung ist über HANDYPARKEN möglich.",
+    contactBookButton: "Termin vereinbaren",
+    contactMapPoint: "Erzherzog-Karl-Straße 25 / Top 1, 1220 Wien",
+    contactMapButton: "Standort öffnen",
+    contactMeetingTitle: "Termine finden statt:",
+    contactMeetingItem1: "nach vorheriger Vereinbarung",
+    contactMeetingItem2: "online",
+    contactMeetingItem3: "im Büro in Wien",
+    contactMeetingCopy: "Wir respektieren Ihre Zeit und behandeln jedes Gespräch vertraulich.",
+    leadKicker: "Persönliche Anfrage",
+    leadTitle: "Stellen Sie dem Team von IMMO ALL IN Ihre Frage",
+    leadCopy: "Hinterlassen Sie Ihre Kontaktdaten. Wir melden uns für eine persönliche Beratung.",
+    footerCopy: "Wien, Österreich · +43 660 7793151 · office@immoallin.com",
+    sourceNote: "Impressum, Datenschutzerklärung und Nutzungsbedingungen finden Sie im Fußbereich der Website.",
+    stickyCta: "Anfrage senden",
+    thanksLead: "Vielen Dank für Ihre Anfrage. Das Team von IMMO ALL IN meldet sich zeitnah bei Ihnen.",
+    thanksOwner: "Vielen Dank für Ihre Anfrage. Das Team von IMMO ALL IN meldet sich zeitnah bei Ihnen.",
+    thanksExtended: "Danke. Die zusätzlichen Informationen wurden gespeichert.",
+    requestDetails: "Anfrage senden",
+    bookViewing: "Termin vereinbaren",
+    locked: "Fotos, Unterlagen und Objektdetails werden ergänzt, sobald die Objektpräsentation vorbereitet ist.",
+    costLabels: {
+      purchase: "Objektpreis",
+      transfer: "Grunderwerbsteuer · 3,5%",
+      land: "Eintragung des Eigentumsrechts · 1,1%",
+      broker: "Maklerprovision · 3% + 20% USt",
+      notary: "Geschätzte Kosten für Vertrags- und Treuhandabwicklung",
+      mortgage: "Finanzierungsberatung",
+      total: "Geschätztes Gesamtbudget",
+      note: "Dies ist eine vorläufige Einschätzung und keine Rechts-, Steuer- oder Finanzberatung.",
+    },
+    scenarios: [
+      ["01", "Immobilien kaufen", "Objektsuche, Unterlagenprüfung, Transaktionskoordination und Begleitung durch die wichtigsten Kaufphasen in Österreich."],
+      ["02", "Immobilien als Kapitalanlage", "Objekte, die nach Rendite, Strategie, Liquidität und langfristigem Vermögenswert geprüft werden."],
+      ["03", "Immobilien mieten", "Wohnungssuche nach Ihren Anforderungen, mit Begleitung durch den Mietprozess."],
+      ["04", "Verkauf und Eigentümerberatung", "Objektvorbereitung, Verkaufsstrategie, Käuferkommunikation und Koordination der Transaktion."],
+    ],
+    privateBenefits: [
+      ["01", "Persönliche Beratung", "Wir klären Ihre Ziele, Ihr Budget und die Kaufstrategie."],
+      ["02", "Objektauswahl", "Wir erstellen eine passende Vorauswahl nach Ihren Prioritäten."],
+      ["03", "Analyse und Prüfung", "Wir prüfen Objekt, Unterlagen, rechtliche Punkte und Anlagelogik."],
+      ["04", "Koordination der Transaktion", "Wir koordinieren Verhandlungen, Notariatsprozess, Finanzierung und Abstimmung der Parteien."],
+      ["05", "Kaufabschluss", "Wir koordinieren Unterzeichnung, Übergabe und weitere Schritte nach der Transaktion."],
+    ],
+    benefits: [
+      ["01", "Beratung", "Wir klären Ziel, Budget, Zeitplan und zentrale Rahmenbedingungen."],
+      ["02", "Strategie", "Wir skizzieren den passenden Weg für Kauf, Miete, Verkauf oder Kapitalanlage."],
+      ["03", "Auswahl", "Wir wählen Objekte und Möglichkeiten nach den tatsächlichen Zielen des Kunden aus."],
+      ["04", "Koordination", "Wir koordinieren Prozess, Unterlagen, Besichtigungen und Kommunikation."],
+    ],
+    properties: [
+      {
+        title: "Objekt 01",
+        price: "in Vorbereitung",
+        meta: ["Kauf", "Wien", "auf Anfrage"],
+        status: "Demnächst",
+        logic: "Das erste Objekt erscheint hier, sobald Fotos, Beschreibung und Verfügbarkeit vorbereitet sind.",
+        image: "assets/Фон 3. Как проходит покупка.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Objekt 02",
+        price: "in Vorbereitung",
+        meta: ["Kapitalanlage", "Österreich", "auf Anfrage"],
+        status: "Demnächst",
+        logic: "Reserviert für ein Anlageobjekt mit zentralen Parametern, kurzer Begründung und klarer Anfrageoption.",
+        image: "assets/Фон 7. Инвесторам.png",
+        imagePosition: "center",
+      },
+      {
+        title: "Objekt 03",
+        price: "in Vorbereitung",
+        meta: ["Miete", "Verkauf", "auf Anfrage"],
+        status: "Demnächst",
+        logic: "Reserviert für ein drittes Objekt. Fotos, Parameter und Beschreibung werden ergänzt, sobald sie bereitstehen.",
+        image: "assets/Фон 8. Собственникам.png",
+        imagePosition: "center",
+      },
+    ],
+    process: [
+      ["Ziel klären", "Wir richten die Kaufstrategie an Ihren Zielen und Ihrem Budget aus."],
+      ["Käuferstatus prüfen", "Wir prüfen die rechtlichen und organisatorischen Voraussetzungen der Transaktion in Österreich."],
+      ["Objektauswahl vorbereiten", "Wir suchen Objekte, die zur Anfrage und zu den Anlagezielen passen."],
+      ["Besichtigungen organisieren", "Wir begleiten Besichtigungen und schätzen das Objekt professionell ein."],
+      ["Gesamtkosten berechnen", "Steuern, Eintragung, Abwicklungskosten und weitere Nebenkosten werden vorab geprüft."],
+      ["Transaktion koordinieren", "Wir begleiten den Prozess bis zum Kaufabschluss und zur Eintragung des Eigentumsrechts."],
+    ],
+    buyers: [
+      ["EU-/EWR-Bürgerinnen und -Bürger sowie Schweizer Staatsangehörige", "Der Immobilienkauf erfolgt in der Regel zu ähnlichen Bedingungen wie für lokale Käufer."],
+      ["Käufer aus Drittstaaten", "In bestimmten Fällen kann eine Genehmigung der zuständigen Behörde erforderlich sein. Wir begleiten den Prozess."],
+      ["Übersiedlung nach Österreich", "Wir berücksichtigen Infrastruktur, Schule, Verkehr und Alltagskomfort für Sie und Ihre Familie."],
+      ["Anlageansatz", "Wir analysieren Liquidität, Rendite, Mietpotenzial und Kostenstruktur."],
+    ],
+    investmentMetrics: [
+      ["Rendite", "Einschätzung der aktuellen und prognostizierten Rendite anhand relevanter Faktoren."],
+      ["Liquidität der Lage", "Analyse von Nachfrage, Angebotsbegrenzungen und Wertsteigerungspotenzial."],
+      ["Leerstandsrisiko", "Wahrscheinlichkeit von Leerstandsphasen bei Vermietung und Möglichkeiten der Reduktion."],
+      ["Wachstumspotenzial", "Perspektiven der Wertsteigerung mittel- und langfristig."],
+      ["Kosten", "Kostenstruktur, Steuern, Gebühren und mögliche zusätzliche Aufwendungen."],
+      ["Mögliche Miete", "Mietpotenzial, Nachfrage am Mietmarkt und erzielbares Mietniveau."],
+      ["Wiederverkauf", "Einschätzung der Ausstiegsmöglichkeiten und der erwarteten Nachfrage beim Verkauf."],
+      ["Risikostufe", "Bewertung marktbezogener, rechtlicher und wirtschaftlicher Risiken der Investition."],
+    ],
+    principles: [
+      ["01", "Kundeninteressen", "Jede Empfehlung richtet sich nach Ihren Zielen und Prioritäten."],
+      ["02", "Transparenz", "Klare Kommunikation in jeder Phase der Zusammenarbeit."],
+      ["03", "Expertise", "Marktkenntnis, Analyse und Zugang zu nicht öffentlich verfügbaren Möglichkeiten."],
+      ["04", "Ergebnis", "Wir achten auf die Qualität der Begleitung und das finanzielle Ergebnis."],
+    ],
+  },
+};
+
+Object.entries(contentOverrides).forEach(([language, overrides]) => {
+  Object.assign(content[language], overrides);
+});
 
 let currentLanguage = "ru";
 
 const selectors = {
   header: document.querySelector("[data-header]"),
   languageButtons: document.querySelectorAll("[data-lang]"),
+  navLinks: document.querySelectorAll(".desktop-nav a[href^='#']"),
   trustList: document.querySelector("[data-trust-list]"),
   scenarioGrid: document.querySelector("[data-scenario-grid]"),
   privateList: document.querySelector("[data-private-list]"),
   activityRail: document.querySelector("[data-activity-rail]"),
   aboutVideoRail: document.querySelector("[data-about-video-rail]"),
+  principleGrid: document.querySelector("[data-principle-grid]"),
   benefitGrid: document.querySelector("[data-benefit-grid]"),
   propertyRail: document.querySelector("[data-property-rail]"),
   processList: document.querySelector("[data-process-list]"),
@@ -983,6 +1970,8 @@ const selectors = {
   extendedForm: document.querySelector("[data-extended-form]"),
   ownerForm: document.querySelector("[data-owner-form]"),
 };
+
+let pendingLeadContext = null;
 
 const formatters = {
   ru: new Intl.NumberFormat("ru-RU", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }),
@@ -1021,18 +2010,156 @@ function setAttributes(copy) {
   });
 }
 
+function getSeoBaseUrl() {
+  const configured = window.IMMO_ALL_IN_CONFIG && window.IMMO_ALL_IN_CONFIG.siteUrl;
+  if (configured) return configured.replace(/\/$/, "");
+  return `${window.location.origin}${window.location.pathname.replace(/\/(?:index\.html)?$/, "")}`.replace(/\/$/, "");
+}
+
+function getNormalizedSeoPath() {
+  let path = window.location.pathname || "/";
+  try {
+    const configuredPath = new URL(getSeoBaseUrl()).pathname.replace(/\/$/, "");
+    if (configuredPath && configuredPath !== "/" && path.startsWith(configuredPath)) {
+      path = path.slice(configuredPath.length) || "/";
+    }
+  } catch (error) {
+    // Keep the browser path if the configured site URL is not parseable.
+  }
+  return path || "/";
+}
+
+function getCurrentSeoPageKey() {
+  const sectionId = (window.location.hash || "").replace("#", "");
+  if (seoSectionMap[sectionId]) return seoSectionMap[sectionId];
+
+  const pathKey = seoPathMap[getNormalizedSeoPath()];
+  if (pathKey) return pathKey;
+
+  return "home";
+}
+
+function getSeoPage(pageKey = getCurrentSeoPageKey()) {
+  const languageSeo = seoPages[currentLanguage] || seoPages.ru;
+  return languageSeo.pages[pageKey] || languageSeo.pages.home;
+}
+
+function getSeoUrl(pageKey, language = currentLanguage) {
+  const languageSeo = seoPages[language] || seoPages.ru;
+  const page = languageSeo.pages[pageKey] || languageSeo.pages.home;
+  const base = getSeoBaseUrl();
+  const path = page.path === "/" ? "/" : page.path;
+  return `${base}${path}?lang=${language}`;
+}
+
+function getSeoAssetUrl(assetPath) {
+  return new URL(assetPath, `${getSeoBaseUrl()}/`).href;
+}
+
+function setSeoMeta(name, value) {
+  if (!value) return;
+  const attribute = name.startsWith("og:") ? "property" : "name";
+  let node = document.querySelector(`meta[data-seo-meta="${name}"]`) || document.querySelector(`meta[${attribute}="${name}"]`);
+  if (!node) {
+    node = document.createElement("meta");
+    node.setAttribute(attribute, name);
+    node.dataset.seoMeta = name;
+    document.head.appendChild(node);
+  }
+  node.setAttribute("content", value);
+}
+
+function updateSeoMeta(pageKey = getCurrentSeoPageKey()) {
+  const languageSeo = seoPages[currentLanguage] || seoPages.ru;
+  const page = getSeoPage(pageKey);
+  const url = getSeoUrl(pageKey, currentLanguage);
+  const image = getSeoAssetUrl("assets/Фон 1. Стартовая страница.png");
+  const keywords = {
+    ru: "недвижимость в Австрии, купить недвижимость в Австрии, недвижимость Вена, инвестиции в недвижимость Австрия, расходы при покупке недвижимости Австрия, собственники недвижимости Австрия, IMMO ALL IN",
+    en: "real estate Austria, buy property in Austria, Vienna real estate, real estate investment Austria, property purchase costs Austria, property owners Austria, IMMO ALL IN",
+    de: "Immobilien Österreich, Immobilien kaufen Österreich, Immobilien Wien, Anlageimmobilien Österreich, Kosten Immobilienkauf Österreich, Immobilieneigentümer Österreich, IMMO ALL IN",
+  };
+
+  document.title = page.title;
+  setSeoMeta("description", page.description);
+  setSeoMeta("keywords", keywords[currentLanguage] || keywords.ru);
+  setSeoMeta("og:title", page.ogTitle);
+  setSeoMeta("og:description", page.ogDescription);
+  setSeoMeta("og:url", url);
+  setSeoMeta("og:locale", languageSeo.locale);
+  setSeoMeta("og:image", image);
+  setSeoMeta("og:image:alt", page.h1);
+  setSeoMeta("twitter:title", page.ogTitle);
+  setSeoMeta("twitter:description", page.ogDescription);
+  setSeoMeta("twitter:image", image);
+
+  const canonical = document.querySelector("[data-seo-canonical]") || document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.setAttribute("href", url);
+
+  Object.keys(seoPages).forEach((language) => {
+    const alternate = document.querySelector(`[data-seo-alternate="${language}"]`);
+    if (alternate) alternate.setAttribute("href", getSeoUrl(pageKey, language));
+  });
+  const defaultAlternate = document.querySelector('[data-seo-alternate="x-default"]');
+  if (defaultAlternate) defaultAlternate.setAttribute("href", getSeoUrl(pageKey, "ru"));
+
+  const structuredData = document.querySelector('[data-seo-json="business"]');
+  if (structuredData) {
+    structuredData.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      name: "IMMO ALL IN",
+      url,
+      image,
+      description: page.description,
+      telephone: "+43 660 7793151",
+      email: "office@immoallin.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Erzherzog-Karl-Straße 25 / Top 1",
+        postalCode: "1220",
+        addressLocality: "Wien",
+        addressCountry: "AT",
+      },
+      areaServed: ["Wien", "Österreich"],
+      availableLanguage: ["Russian", "English", "German"],
+      sameAs: ["https://www.instagram.com/immo_all_in/"],
+    });
+  }
+}
+
 function renderTrust(items) {
   selectors.trustList.innerHTML = items.map((item) => `<span class="trust-pill">${item}</span>`).join("");
 }
 
+function renderPrivateTitle(copy) {
+  const node = document.querySelector('[data-i18n="privateTitle"]');
+  const title = copy.privateTitle || "";
+  const highlight = copy.privateTitleHighlight || "";
+  if (!node || !title || !highlight) return;
+
+  const index = title.toLocaleLowerCase().indexOf(highlight.toLocaleLowerCase());
+  if (index < 0) return;
+
+  node.textContent = "";
+  node.append(document.createTextNode(title.slice(0, index)));
+
+  const accentNode = document.createElement("span");
+  accentNode.className = "title-accent";
+  accentNode.textContent = title.slice(index, index + highlight.length);
+  node.append(accentNode, document.createTextNode(title.slice(index + highlight.length)));
+}
+
 function renderScenarios(items) {
+  const links = ["#buying", "#invest", "#request", "#owners"];
   selectors.scenarioGrid.innerHTML = items
     .map(
       ([label, title, copy], index) => `
-        <a class="scenario-card" href="${index === 3 ? "#owners" : "#lead"}" data-scenario="${index}">
+        <a class="scenario-card" href="${links[index] || "#request"}" data-scenario="${index}">
           <span>${label}</span>
           <h3>${title}</h3>
           <p>${copy}</p>
+          <span class="scenario-arrow" aria-hidden="true">→</span>
         </a>
       `
     )
@@ -1040,7 +2167,24 @@ function renderScenarios(items) {
 }
 
 function renderPrivateList(items) {
-  selectors.privateList.innerHTML = items.map((item) => `<span>${item}</span>`).join("");
+  selectors.privateList.innerHTML = items
+    .map((item, index) => {
+      if (Array.isArray(item)) {
+        const [number, title, copy] = item;
+        return `
+          <article class="private-process-step">
+            <span class="private-process-number">${number || String(index + 1).padStart(2, "0")}</span>
+            <div class="private-process-copy">
+              <h3>${title}</h3>
+              <p>${copy}</p>
+            </div>
+          </article>
+        `;
+      }
+
+      return `<span>${item}</span>`;
+    })
+    .join("");
 }
 
 function getActivitySortValue(item) {
@@ -1054,6 +2198,9 @@ function getVideoPoster(src) {
 }
 
 function renderActivityVideos(items, copy) {
+  if (!selectors.activityRail) return;
+  const section = selectors.activityRail.closest(".activity-section");
+  if (section && getComputedStyle(section).display === "none") return;
   const sortedItems = [...items].sort((a, b) => getActivitySortValue(b) - getActivitySortValue(a));
 
   selectors.activityRail.innerHTML = sortedItems
@@ -1077,6 +2224,7 @@ function renderActivityVideos(items, copy) {
 }
 
 function renderAboutVideos(items, copy) {
+  if (!selectors.aboutVideoRail) return;
   selectors.aboutVideoRail.innerHTML = items
     .map((src, index) => {
       const number = String(index + 1).padStart(2, "0");
@@ -1097,7 +2245,23 @@ function renderAboutVideos(items, copy) {
     .join("");
 }
 
+function renderPrinciples(items) {
+  if (!selectors.principleGrid) return;
+  selectors.principleGrid.innerHTML = items
+    .map(
+      ([number, title, copy]) => `
+        <article class="principle-card">
+          <span>${number}</span>
+          <h3>${title}</h3>
+          <p>${copy}</p>
+        </article>
+      `
+    )
+    .join("");
+}
+
 function renderBenefits(items) {
+  if (!selectors.benefitGrid) return;
   selectors.benefitGrid.innerHTML = items
     .map(
       ([number, title, copy]) => `
@@ -1174,12 +2338,16 @@ function renderBuyerGrid(items) {
 function renderInvestment(items) {
   selectors.investmentGrid.innerHTML = items
     .map(
-      (title, index) => `
+      (item, index) => {
+        const [title, copy = ""] = Array.isArray(item) ? item : [item, ""];
+        return `
         <article class="metric-card">
           <span>${String(index + 1).padStart(2, "0")}</span>
           <h3>${title}</h3>
+          ${copy ? `<p>${copy}</p>` : ""}
         </article>
-      `
+      `;
+      }
     )
     .join("");
 }
@@ -1208,6 +2376,8 @@ function renderProofMedia(item) {
 }
 
 function renderProof(items) {
+  const section = selectors.proofGrid && selectors.proofGrid.closest(".social-proof");
+  if (!selectors.proofGrid || (section && getComputedStyle(section).display === "none")) return;
   selectors.proofGrid.innerHTML = items
     .map(
       (item) => `
@@ -1225,6 +2395,8 @@ function renderProof(items) {
 }
 
 function renderFaq(items) {
+  const section = selectors.faqList && selectors.faqList.closest(".faq");
+  if (!selectors.faqList || (section && getComputedStyle(section).display === "none")) return;
   selectors.faqList.innerHTML = items
     .map(
       (item) => `
@@ -1252,6 +2424,7 @@ function renderAll() {
   const copy = getCopy();
   document.documentElement.lang = currentLanguage;
   document.title = copy.title;
+  updateLegalPageLinks();
 
   Object.entries(copy).forEach(([key, value]) => {
     if (typeof value === "string") {
@@ -1259,12 +2432,14 @@ function renderAll() {
     }
   });
   setAttributes(copy);
+  renderPrivateTitle(copy);
 
   renderTrust(copy.trust);
   renderScenarios(copy.scenarios);
   renderPrivateList(copy.privateBenefits);
   renderActivityVideos(activityVideos, copy);
   renderAboutVideos(aboutVideos, copy);
+  renderPrinciples(copy.principles || []);
   renderBenefits(copy.benefits);
   renderProperties(copy.properties);
   renderProcess(copy.process);
@@ -1273,6 +2448,17 @@ function renderAll() {
   renderProof(copy.proof);
   renderFaq(copy.faq);
   calculateCosts();
+  updateSeoMeta();
+}
+
+function updateLegalPageLinks() {
+  document.querySelectorAll('a[href^="terms.html"], a[href^="privacy.html"]').forEach((link) => {
+    const href = link.getAttribute("href");
+    const [beforeHash, hash = ""] = href.split("#");
+    const path = beforeHash.split("?")[0];
+    if (path !== "terms.html" && path !== "privacy.html") return;
+    link.setAttribute("href", `${path}?lang=${currentLanguage}${hash ? `#${hash}` : ""}`);
+  });
 }
 
 function setLanguage(language) {
@@ -1298,32 +2484,75 @@ function inferLanguage() {
   return "en";
 }
 
-function calculateCosts() {
+function getSelectedText(select) {
+  const selected = select && select.selectedOptions ? select.selectedOptions[0] : null;
+  return selected ? selected.textContent.trim() : "";
+}
+
+function getCheckedOption(form, name) {
+  const input = form.querySelector(`input[name="${name}"]:checked`);
+  const label = input ? input.closest("label") : null;
+  return {
+    value: input ? input.value : "",
+    label: label ? label.textContent.trim() : "",
+  };
+}
+
+function getCalculatorSnapshot() {
   if (!selectors.calculatorForm) return;
   const copy = getCopy();
   const form = selectors.calculatorForm;
-  const price = Number(form.price.value) || 0;
-  const hasBroker = form.has_broker.checked;
-  const hasMortgage = form.has_mortgage.checked;
-  const loanAmount = Number(form.loan_amount.value) || 0;
-
-  selectors.loanField.hidden = !hasMortgage;
+  const priceField = form.elements.price;
+  const objectTypeField = form.elements.object_type;
+  const financing = getCheckedOption(form, "financing");
+  const broker = getCheckedOption(form, "has_broker");
+  const price = Number(priceField ? priceField.value : 0) || 0;
+  const hasBroker = broker.value !== "no";
 
   const costs = [
-    [copy.costLabels.purchase, price],
-    [copy.costLabels.transfer, price * 0.035],
-    [copy.costLabels.land, price * 0.011],
+    { key: "purchase_price", label: copy.costLabels.purchase, amount: price, formatted: money(price) },
+    { key: "transfer_tax", label: copy.costLabels.transfer, amount: price * 0.035, formatted: money(price * 0.035) },
+    { key: "land_register", label: copy.costLabels.land, amount: price * 0.011, formatted: money(price * 0.011) },
   ];
 
-  if (hasBroker) costs.push([copy.costLabels.broker, price * 0.036]);
-  costs.push([copy.costLabels.notary, price * 0.02]);
-  if (hasMortgage) costs.push([copy.costLabels.mortgage, loanAmount * 0.012]);
+  const notaryCost = price * 0.0126666667;
+  costs.push({ key: "transaction_support", label: copy.costLabels.notary, amount: notaryCost, formatted: money(notaryCost) });
 
-  const total = costs.reduce((sum, [, value]) => sum + value, 0);
+  if (hasBroker) {
+    const brokerCost = price * 0.036;
+    costs.push({ key: "broker_commission", label: copy.costLabels.broker, amount: brokerCost, formatted: money(brokerCost) });
+  }
+
+  const total = costs.reduce((sum, item) => sum + item.amount, 0);
+
+  return {
+    price,
+    price_formatted: money(price),
+    object_type: objectTypeField ? objectTypeField.value : "",
+    object_type_label: getSelectedText(objectTypeField),
+    financing: financing.value,
+    financing_label: financing.label,
+    has_broker: hasBroker,
+    broker_label: broker.label,
+    costs,
+    estimated_total: total,
+    estimated_total_formatted: money(total),
+  };
+}
+
+function calculateCosts() {
+  if (!selectors.calculatorForm) return;
+  const snapshot = getCalculatorSnapshot();
+  if (!snapshot || !selectors.costOutput) return;
+
   selectors.costOutput.innerHTML = `
-    ${costs.map(([label, value]) => `<div class="cost-line"><span>${label}</span><strong>${money(value)}</strong></div>`).join("")}
-    <div class="cost-line cost-total"><span>${copy.costLabels.total}</span><strong>${money(total)}</strong></div>
-    <p class="legal-note">${copy.costLabels.note}</p>
+    <div class="cost-lines">
+      ${snapshot.costs.map((item) => `<div class="cost-line"><span>${item.label}</span><strong>${item.formatted}</strong></div>`).join("")}
+    </div>
+    <div class="cost-total">
+      <span>${getCopy().costLabels.total}</span>
+      <strong>${snapshot.estimated_total_formatted}</strong>
+    </div>
   `;
 }
 
@@ -1365,6 +2594,59 @@ function storeRecord(collection, record) {
   localStorage.setItem(key, JSON.stringify(previous));
 }
 
+function captureCalculatorLeadContext() {
+  const calculator = getCalculatorSnapshot();
+  if (!calculator) return null;
+
+  pendingLeadContext = {
+    source: "budget_calculator",
+    calculator,
+    captured_at: new Date().toISOString(),
+  };
+
+  sessionStorage.setItem("immo-all-in-pending-lead-context", JSON.stringify(pendingLeadContext));
+  return pendingLeadContext;
+}
+
+function getPendingLeadContext() {
+  if (pendingLeadContext) return pendingLeadContext;
+
+  try {
+    const stored = sessionStorage.getItem("immo-all-in-pending-lead-context");
+    pendingLeadContext = stored ? JSON.parse(stored) : null;
+  } catch (error) {
+    pendingLeadContext = null;
+  }
+
+  return pendingLeadContext;
+}
+
+function clearPendingLeadContext() {
+  pendingLeadContext = null;
+  sessionStorage.removeItem("immo-all-in-pending-lead-context");
+}
+
+function withLeadContext(data) {
+  const context = getPendingLeadContext();
+  if (!context || context.source !== "budget_calculator" || !context.calculator) return data;
+
+  return {
+    ...data,
+    lead_context: context.source,
+    calculator_price: context.calculator.price,
+    calculator_price_formatted: context.calculator.price_formatted,
+    calculator_object_type: context.calculator.object_type,
+    calculator_object_type_label: context.calculator.object_type_label,
+    calculator_financing: context.calculator.financing,
+    calculator_financing_label: context.calculator.financing_label,
+    calculator_has_broker: context.calculator.has_broker,
+    calculator_estimated_total: context.calculator.estimated_total,
+    calculator_estimated_total_formatted: context.calculator.estimated_total_formatted,
+    calculator_breakdown: context.calculator.costs,
+    calculator_captured_at: context.captured_at,
+  };
+}
+
 async function sendRecordToEndpoint(record) {
   const config = window.IMMO_ALL_IN_CONFIG || {};
   const endpoint = (config.formEndpoint || "").trim();
@@ -1399,9 +2681,17 @@ function setStatus(node, message, delivery) {
   node.textContent = delivery && delivery.enabled && !delivery.ok ? `${message} ${getCopy().deliveryError}` : message;
 }
 
+function smoothScrollToElement(target) {
+  if (!target) return;
+  const headerHeight = selectors.header ? selectors.header.offsetHeight : 0;
+  const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - headerHeight + 1);
+  window.scrollTo({ top, behavior: "smooth" });
+}
+
 function revealExtendedForm() {
+  if (!selectors.extendedForm) return;
   selectors.extendedForm.hidden = false;
-  selectors.extendedForm.scrollIntoView({ behavior: "smooth", block: "center" });
+  smoothScrollToElement(selectors.extendedForm);
 }
 
 async function handleLeadSubmit(event) {
@@ -1409,10 +2699,17 @@ async function handleLeadSubmit(event) {
   const form = event.currentTarget;
   const honeypot = form.querySelector('[name="company_fax"]');
   if (honeypot && honeypot.value) return;
-  const { delivery } = await persistSubmission("client-leads", formToObject(form));
+  const { delivery } = await persistSubmission("client-leads", withLeadContext(formToObject(form)));
   const status = form.querySelector("[data-form-status], [data-final-status]");
   setStatus(status, getCopy().thanksLead, delivery);
+  clearPendingLeadContext();
   revealExtendedForm();
+}
+
+function handleCalculatorSubmit(event) {
+  event.preventDefault();
+  captureCalculatorLeadContext();
+  smoothScrollToElement(document.querySelector("#request"));
 }
 
 async function handleOwnerSubmit(event) {
@@ -1431,10 +2728,38 @@ async function handleExtendedSubmit(event) {
   setStatus(status, getCopy().thanksExtended, delivery);
 }
 
-function bindEvents() {
-  window.addEventListener("scroll", () => {
-    selectors.header.classList.toggle("is-scrolled", window.scrollY > 24);
+function updateActiveNavigation() {
+  const navLinks = Array.from(selectors.navLinks);
+  if (!navLinks.length) return;
+
+  const activationPoint = window.scrollY + Math.min(window.innerHeight * 0.38, 360);
+  let activeLink = null;
+
+  navLinks.forEach((link) => {
+    const href = link.getAttribute("href");
+    const id = href ? href.slice(1) : "";
+    const section = id ? document.getElementById(id) : null;
+    if (!section) return;
+
+    const top = section.offsetTop;
+    const bottom = top + section.offsetHeight;
+    if (activationPoint >= top && activationPoint < bottom) {
+      activeLink = link;
+    }
   });
+
+  navLinks.forEach((link) => {
+    link.classList.toggle("is-active", link === activeLink);
+  });
+}
+
+function updateHeaderState() {
+  selectors.header.classList.toggle("is-scrolled", window.scrollY > 24);
+  updateActiveNavigation();
+}
+
+function bindEvents() {
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
 
   selectors.languageButtons.forEach((button) => {
     button.addEventListener("click", () => setLanguage(button.dataset.lang));
@@ -1442,20 +2767,43 @@ function bindEvents() {
 
   selectors.calculatorForm.addEventListener("input", calculateCosts);
   selectors.calculatorForm.addEventListener("change", calculateCosts);
+  selectors.calculatorForm.addEventListener("submit", handleCalculatorSubmit);
 
   selectors.leadForms.forEach((form) => {
     form.addEventListener("submit", handleLeadSubmit);
   });
 
   selectors.ownerForm.addEventListener("submit", handleOwnerSubmit);
-  selectors.extendedForm.addEventListener("submit", handleExtendedSubmit);
+  if (selectors.extendedForm) {
+    selectors.extendedForm.addEventListener("submit", handleExtendedSubmit);
+  }
 
   document.addEventListener("click", (event) => {
+    const calculatorCta = event.target.closest(".calc-consult-button");
+    if (calculatorCta) {
+      captureCalculatorLeadContext();
+    }
+
+    const anchor = event.target.closest('a[href^="#"]');
+    if (anchor) {
+      const target = document.querySelector(anchor.getAttribute("href"));
+      if (target) {
+        event.preventDefault();
+        history.pushState(null, "", anchor.getAttribute("href"));
+        updateSeoMeta();
+        smoothScrollToElement(target);
+        window.setTimeout(updateActiveNavigation, 360);
+        return;
+      }
+    }
+
     const action = event.target.closest("[data-property-action]");
     if (!action) return;
-    document.querySelector("#lead").scrollIntoView({ behavior: "smooth" });
+    smoothScrollToElement(document.querySelector("#request"));
   });
 }
 
 bindEvents();
 setLanguage(inferLanguage());
+updateHeaderState();
+window.addEventListener("hashchange", () => updateSeoMeta());
