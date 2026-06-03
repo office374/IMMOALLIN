@@ -2811,7 +2811,7 @@ select option {
 .buyers {
   background:
     linear-gradient(180deg, rgba(8, 8, 8, 0.78), rgba(8, 8, 8, 0.9)),
-    url("assets/foreign-buyers-bg.png");
+    url("assets/foreign-buyers-bg.png?v=20260603a");
   background-size: cover;
   background-position: center;
   border-top: 1px solid rgba(210, 163, 95, 0.1);
@@ -5059,7 +5059,7 @@ textarea,
   background:
     linear-gradient(90deg, rgba(8, 8, 8, 0.88) 0%, rgba(8, 8, 8, 0.78) 33%, rgba(8, 8, 8, 0.32) 62%, rgba(8, 8, 8, 0.14) 100%),
     linear-gradient(180deg, rgba(8, 8, 8, 0.22) 0%, rgba(8, 8, 8, 0.1) 48%, rgba(8, 8, 8, 0.42) 100%),
-    url("assets/foreign-buyers-bg.png");
+    url("assets/foreign-buyers-bg.png?v=20260603a");
   background-size: cover;
   background-position: center;
   border-top: 1px solid rgba(210, 163, 95, 0.12);
@@ -5205,7 +5205,7 @@ textarea,
     background:
       linear-gradient(90deg, rgba(8, 8, 8, 0.9) 0%, rgba(8, 8, 8, 0.72) 38%, rgba(8, 8, 8, 0.26) 70%, rgba(8, 8, 8, 0.16) 100%),
       linear-gradient(180deg, rgba(8, 8, 8, 0.24), rgba(8, 8, 8, 0.38)),
-      url("assets/foreign-buyers-bg.png");
+      url("assets/foreign-buyers-bg.png?v=20260603a");
     background-size: cover;
     background-position: center;
   }
@@ -5250,7 +5250,7 @@ textarea,
     padding: 72px 16px 86px;
     background:
       linear-gradient(180deg, rgba(8, 8, 8, 0.5) 0%, rgba(8, 8, 8, 0.88) 50%, rgba(8, 8, 8, 0.94) 100%),
-      url("assets/foreign-buyers-bg.png");
+      url("assets/foreign-buyers-bg.png?v=20260603a");
     background-size: cover;
     background-position: center;
   }
